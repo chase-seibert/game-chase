@@ -9,14 +9,23 @@ Game Chase is a static HTML/CSS/JavaScript application. Build using `make build`
 - `site/app.js`: catalog rendering, hash navigation, event delegation, filtering, details and backup workflows.
 - `site/state.js`: pure state transitions, ranking, merge and Steam import helpers.
 - `site/data/catalog.json`: source of truth for the curator-maintained catalog and initial selections; build also emits `data/catalog.js` for opening the build without an HTTP server.
+- `scripts/serve.py`: loopback preview server that saves local edits to `site/data/personal.json`.
 - `scripts/steam_import.py`: optional authenticated/local JSON Steam import (server/CLI only).
 - `scripts/validate.py`, `tests/`: catalog schema checks, Python import tests, JS state tests and renderer/action smoke tests.
 
 ## State and data flow
 
-Catalog data is maintained in Git and read-only to browsers. First visits initialize the watchlist using the supplied notes in their original order, with no inferred favorites. User changes (rank, watch/unwatch, dismiss, favorites, custom entries and local Steam imports) persist per origin/device using localStorage. JSON backup/restore transfers that state explicitly; it is not a cloud sync feature. Export the backup for a future Codex curation pass if you want the refresh to consider changes made locally.
+Catalog data is maintained in Git in `site/data/catalog.json`. The local preview started with `make run` saves ratings, reviews and selections to `site/data/personal.json` and a browser copy in localStorage under `game-chase.state.v1`. All preview ports for this checkout share the JSON file. The browser copy belongs to the exact origin, including hostname and port. A plain static server cannot write the shared file and displays Browser only mode. Its data can be downloaded from `recover.html` at that same origin. The preview rejects saves from stale tabs when the shared snapshot has changed. Export the browser copy before reloading if a conflict occurs.
 
-Catalog records retain stable IDs. `kind` is candidate or played; watched/favorite flags are separate, enabling watched replays. Each score is an independently sourced platform/edition-specific Metacritic observation. Each offer records price, regular price, edition, currency, store, source URL and observation/expiry dates. No known expiry means the offer is displayed as a current snapshot only on its observation date; it becomes a historical price after that. Store artwork is remotely served by Steam's own asset CDN; fallback titles and backgrounds are used if unavailable. No credentials or Steam account ID are in the deployed catalog.
+Build includes the snapshot in `data/personal.js`, so GitHub Pages displays the same selections in read only mode. Pages does not accept edits. Use `?view=published` on the local preview to see the published view. Commit the snapshot with the catalog when publishing.
+
+First visits use the curated defaults when no snapshot exists. Upcoming games are tracked separately in Releases. Library is a single list sorted by personal score, with unrated games last. Within each score, games with written reviews appear first, followed by alphabetical order. Review excerpts expand in place. Each game supports half-star ratings, a written review and up to six screenshots. Steam time is shown when recorded. Existing ten-point scores are converted once. JSON backup and restore remain available in the local preview.
+
+The preview stores uploaded PNG, JPEG and WebP screenshots under `site/assets/reviews/` using content hashes. The personal snapshot references those files. Commit both the snapshot and images to include them in a published build. Removing an attachment removes its reference; the underlying file remains available for other reviews and backups. Published views are read only.
+
+Local previews check the shared snapshot every 15 seconds and when the tab regains focus. Refreshing waits while a dialog is open or a save is pending. If a save fails, the preview keeps the local copy available for export and stops refreshing until reloaded. Legacy rating expansion preserves reviews and screenshots on the first resulting entry.
+
+Catalog records retain stable IDs. `kind` is candidate or played; watchlist flags are separate, enabling watched replays. Each score is an independently sourced platform/edition-specific Metacritic observation. Each offer records price, regular price, edition, currency, store, source URL and observation/expiry dates. No known expiry means the offer is displayed as a current snapshot only on its observation date; it becomes a historical price after that. Curated artwork is stored under `site/assets/covers/` for reliable thumbnails. Series artwork is labeled when used for an unreleased title. Video links open YouTube in a new tab, with a search link when no specific trailer is recorded. No credentials or Steam account ID are in the deployed catalog.
 
 ## Trade-offs
 

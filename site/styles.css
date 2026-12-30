@@ -7,3 +7,106 @@
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 .category{color:var(--accent)!important;font-weight:650}
 #add-game{display:grid;gap:13px}#add-game label{display:grid;gap:5px;font-size:13px;color:var(--muted)}#add-game input,#add-game select{border:1px solid var(--border);border-radius:7px;background:var(--bg);color:var(--ink);padding:10px;width:100%}
+/* Keep fallback artwork readable in the compact list thumbnails. */
+.art,.hero-art{grid-template-columns:minmax(0,1fr)}
+.hero-art{display:grid;place-items:center}
+.list-row .fallback-title{font-size:clamp(9px,1.2vw,13px);line-height:1.1;padding:3px 4px;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;width:100%}
+/* Personal site identity and ratings */
+.sidebar .brand{padding-bottom:2px}
+.tagline{font-size:12px;color:var(--muted);line-height:1.35;margin:0 10px 28px}
+.art[hidden],.art img[hidden],.hero-art img[hidden]{display:none}
+.art-note{font-size:11px;color:var(--muted);line-height:1.35}
+.rating-row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;align-items:center;border:1px solid var(--border);border-radius:10px;padding:14px;background:var(--panel)}
+.rating-row h3{font-size:17px;margin:0}
+.rating-row p{font-size:12px;color:var(--muted);margin:3px 0 0}
+#rating-form{display:grid;gap:13px}
+#rating-form label{display:grid;gap:5px;font-size:13px;color:var(--muted)}
+#rating-form input:not([type=hidden]),#rating-form select{border:1px solid var(--border);border-radius:7px;background:var(--bg);color:var(--ink);padding:10px;width:100%}
+@media(max-width:760px){
+  .sidebar .brand{padding-bottom:3px}
+  .tagline{margin:0 4px 10px}
+  .rating-row{grid-template-columns:28px minmax(0,1fr);gap:8px;padding:11px}
+  .rating-row .row-controls{grid-column:2/-1}
+}
+.mode-label{font-size:11px;color:var(--muted);border:1px solid var(--border);border-radius:20px;padding:3px 9px;white-space:nowrap}
+.star-rating{display:flex;align-items:center;gap:3px;flex-wrap:wrap;margin-top:5px}
+.star{position:relative;display:inline-block;font-size:27px;line-height:1;width:1em;height:1em}
+.star>span{display:block;background:linear-gradient(90deg,var(--gold) var(--fill),#485255 var(--fill));background-clip:text;-webkit-background-clip:text;color:transparent}
+.star-hit{position:absolute;top:0;width:50%;height:100%;padding:0;border:0;background:transparent;border-radius:3px}
+.star-hit.left{left:0}.star-hit.right{right:0}
+.star-hit:hover,.star-hit:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+.star-value{font-size:12px;color:var(--muted);margin-left:6px}
+.star-rating .text-button{font-size:12px;padding:3px 6px}
+@media(max-width:760px){.mode-label{font-size:10px;padding:2px 6px}}
+
+/* Library views and individual ranked games */
+.library-tabs{display:flex;gap:6px;overflow-x:auto;border-bottom:1px solid var(--border);padding-bottom:10px;margin-bottom:22px}
+.library-tabs a{white-space:nowrap}
+.rating-row{grid-template-columns:44px 96px minmax(0,1fr) auto}
+.rating-row .art{border-radius:6px}
+.rating-row+.section-head{margin-top:24px}
+.list+.section-head{margin-top:24px}
+@media(max-width:760px){
+  .rating-row{grid-template-columns:28px 64px minmax(0,1fr)}
+  .rating-row .row-controls{grid-column:2/-1}
+  .library-row .star{font-size:23px}
+}
+
+.rating-row .fallback-title{font-size:11px;line-height:1.15;padding:3px;display:block;overflow-wrap:anywhere;overflow:visible}
+/* Unified library and reviews */
+.library-row{grid-template-columns:112px minmax(0,1fr) auto}
+.library-row .row-controls{align-items:center}
+.library-row .hours{color:var(--muted);font-size:13px}
+.library-row .hours small{font-size:11px;font-weight:500}
+.review-preview{margin-top:8px;color:var(--muted);font-size:13px}
+.review-preview summary{cursor:pointer;color:var(--accent)}
+.review-text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55}
+.review-images{display:flex;gap:8px;flex-wrap:wrap}
+.review-images img{width:112px;aspect-ratio:16/9;object-fit:cover;border-radius:6px;display:block}
+.review-images>div{display:grid;gap:4px}
+#review-form{display:grid;gap:14px}
+#review-form label{display:grid;gap:6px;font-size:13px;color:var(--muted)}
+#review-form textarea,#review-form input{width:100%;border:1px solid var(--border);border-radius:7px;background:var(--bg);color:var(--ink);padding:10px;font:inherit}
+#review-form textarea{resize:vertical}
+#review-form p{margin:0;font-size:12px}
+@media(max-width:760px){
+  .library-row{grid-template-columns:70px minmax(0,1fr)}
+  .library-row .row-controls{grid-column:1/-1;justify-content:flex-start}
+}
+
+/* Preserve full cover art for games without landscape artwork. */
+.contain-art .art-backdrop{object-fit:cover;filter:blur(9px) brightness(.42);transform:scale(1.15)}
+.contain-art .art-cover{object-fit:contain;z-index:1}
+.hero-art.contain-art:after{z-index:2}
+.discover-intro{margin:0 0 30px}
+.hero h2{text-wrap:balance}
+.watch-row .watch-pitch{font-size:14px;line-height:1.55;color:#d0d8d4;margin:10px 0;max-width:68ch}
+.watch-row .row-controls{max-width:220px}
+@media(max-width:760px){
+  .watch-row .row-controls{max-width:none}
+}
+.discover-intro h1{
+  max-width:28ch;
+  margin:9px 0 20px;
+  font-size:clamp(30px,3.6vw,48px);
+  line-height:1.08;
+  letter-spacing:-.045em;
+  text-wrap:balance;
+}
+.discover-intro>div{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(18px,2.4vw,36px);
+}
+.discover-intro p{margin:0;color:#cbd3cf;font-size:15px;line-height:1.6}
+@media(max-width:900px){
+  .discover-intro>div{grid-template-columns:1fr;gap:12px;max-width:68ch}
+}
+
+.review-excerpt{display:block;color:var(--ink);line-height:1.5;overflow-wrap:anywhere}
+.review-preview summary{list-style:none}
+.review-preview summary::-webkit-details-marker{display:none}
+.review-expand,.review-collapse{font-weight:650;display:inline-block;margin-top:3px}
+.review-collapse,.review-preview[open] .review-excerpt,.review-preview[open] .review-expand{display:none}
+.review-preview[open] .review-collapse{display:inline-block}
+.library-row:has(.review-preview){align-items:start}

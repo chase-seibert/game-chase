@@ -3,44 +3,395 @@
   "updatedAt": "2026-12-30",
   "profile": {
     "annualGoal": 2,
+    "discover": {
+      "heading": "I want to get lost in a world and think my way out of a fight.",
+      "paragraphs": [
+        "I still remember waiting for someone to go to work in Morrowind so I could ambush them. The idea that a character had a life of their own and I could plan around it blew me away. I love that freedom, whether I’m wandering around Skyrim as a stealth archer or building settlements in Fallout 4.",
+        "I’m a min-maxer. I’ll restart a game to get my build right, and then I want the game to keep testing it. I love how much a single spell in Baldur’s Gate II or the terrain in Divinity can change a fight. Dark Souls taught me to enjoy figuring out why I died. My biggest gripe is when I get so powerful that those decisions stop mattering.",
+        "I love the pace of Half-Life 2 and the humor in Fallout 4. I rarely finish a game twice, but the characters in Final Fantasy VI got me through a second playthrough 30 years later. And after years of playing with friends, I still dream about EverQuest II. That’s how I want a game to stick with me."
+      ],
+      "order": [
+        "steam-1903340",
+        "steam-1043810",
+        "steam-2186680",
+        "steam-2679460",
+        "steam-480490",
+        "steam-1627720",
+        "steam-1449110",
+        "steam-2677660",
+        "steam-835960",
+        "steam-1569580",
+        "steam-1145350"
+      ],
+      "minScore": 85
+    },
     "steamImportedAt": "2026-12-30",
     "steamSource": "User-provided Steam games page; 45 games with positive playtime.",
     "defaultWatched": [
-      "steam-1086940",
       "steam-1245620",
-      "zelda-botw",
       "steam-632470",
-      "steam-1174180",
       "steam-719040",
       "witcher-3-remastered",
       "steam-1145360",
-      "steam-1030300",
-      "steam-377160",
+      "steam-367520",
       "steam-2623190",
-      "bioshock-remake",
-      "steam-489830",
       "zelda-totk",
       "steam-1091500",
       "steam-1771300",
-      "elder-scrolls-6",
-      "fallout-5",
-      "steam-1845910",
-      "divinity",
-      "super-mario-world",
-      "zelda-link-past",
-      "rock-roll-racing",
-      "ff-vi",
-      "nba-jam",
-      "chrono-trigger",
-      "super-metroid",
-      "donkey-kong-country",
-      "secret-of-mana"
+      "steam-1845910"
     ],
-    "defaultFavorites": [],
     "hardwareNotes": [
       "New TV",
       "Sound system"
-    ]
+    ],
+    "defaultDismissed": [
+      "fallout-5"
+    ],
+    "selectionRevision": "2026-12-30-shortlist",
+    "defaultUpcoming": [
+      "bioshock-remake",
+      "elder-scrolls-6",
+      "divinity"
+    ],
+    "defaultRatings": [
+      {
+        "id": "favorite-1-1",
+        "title": "EverQuest",
+        "gameId": "everquest-free",
+        "category": "games",
+        "score": null
+      },
+      {
+        "id": "favorite-1-1-part-2",
+        "title": "EverQuest II",
+        "gameId": "everquest-2",
+        "category": "games",
+        "score": null
+      },
+      {
+        "id": "favorite-1-2",
+        "title": "Half-Life",
+        "gameId": "steam-70",
+        "category": "games",
+        "score": null
+      },
+      {
+        "id": "favorite-1-2-part-2",
+        "title": "Half-Life 2",
+        "gameId": "steam-220",
+        "category": "games",
+        "score": null
+      },
+      {
+        "id": "favorite-1-3",
+        "title": "The Elder Scrolls III: Morrowind",
+        "gameId": "steam-22320",
+        "category": "games",
+        "score": null
+      },
+      {
+        "id": "favorite-1-3-part-2",
+        "title": "The Elder Scrolls IV: Oblivion",
+        "gameId": "elder-scrolls-4-oblivion",
+        "category": "games",
+        "score": null
+      },
+      {
+        "id": "favorite-1-3-part-3",
+        "title": "The Elder Scrolls V: Skyrim",
+        "gameId": "steam-72850",
+        "category": "games",
+        "score": null
+      },
+      {
+        "id": "favorite-1-4",
+        "title": "Counter-Strike",
+        "gameId": "steam-10",
+        "category": "games",
+        "score": null
+      },
+      {
+        "id": "favorite-1-5",
+        "title": "Baldur’s Gate II: Shadows of Amn",
+        "gameId": "baldurs-gate-2",
+        "category": "games",
+        "score": null
+      },
+      {
+        "id": "favorite-1-6",
+        "title": "Dark Souls",
+        "gameId": "steam-211420",
+        "category": "games",
+        "score": null
+      },
+      {
+        "id": "favorite-1-7",
+        "title": "Red Dead Redemption",
+        "gameId": "red-dead-redemption",
+        "category": "games",
+        "score": null
+      },
+      {
+        "id": "favorite-1-8",
+        "title": "System Shock 2",
+        "gameId": "system-shock-2",
+        "category": "games",
+        "score": null
+      },
+      {
+        "id": "favorite-1-9",
+        "title": "Mass Effect",
+        "gameId": "mass-effect-1",
+        "category": "games",
+        "score": null
+      },
+      {
+        "id": "favorite-1-9-part-2",
+        "title": "Mass Effect 2",
+        "gameId": "mass-effect-2",
+        "category": "games",
+        "score": null
+      },
+      {
+        "id": "favorite-1-10",
+        "title": "Final Fantasy VI",
+        "gameId": "ff-vi",
+        "category": "games",
+        "score": null
+      },
+      {
+        "id": "favorite-2-1",
+        "title": "World of Goo",
+        "gameId": "world-of-goo",
+        "category": "indie",
+        "score": null
+      },
+      {
+        "id": "favorite-2-2",
+        "title": "LOOM",
+        "gameId": "steam-32340",
+        "category": "indie",
+        "score": null
+      },
+      {
+        "id": "favorite-2-3",
+        "title": "Dark Castle",
+        "gameId": "dark-castle",
+        "category": "indie",
+        "score": null
+      },
+      {
+        "id": "favorite-2-4",
+        "title": "Braid",
+        "gameId": "braid",
+        "category": "indie",
+        "score": null
+      },
+      {
+        "id": "favorite-2-5",
+        "title": "The Battle for Wesnoth",
+        "gameId": "steam-599390",
+        "category": "indie",
+        "score": null
+      }
+    ],
+    "ratingExpansions": {
+      "favorite-1-1": {
+        "title": "EverQuest 1 & 2",
+        "items": [
+          {
+            "id": "favorite-1-1",
+            "title": "EverQuest",
+            "gameId": "everquest-free",
+            "category": "games"
+          },
+          {
+            "id": "favorite-1-1-part-2",
+            "title": "EverQuest II",
+            "gameId": "everquest-2",
+            "category": "games"
+          }
+        ]
+      },
+      "favorite-1-2": {
+        "title": "Half-Life 1 & 2",
+        "items": [
+          {
+            "id": "favorite-1-2",
+            "title": "Half-Life",
+            "gameId": "steam-70",
+            "category": "games"
+          },
+          {
+            "id": "favorite-1-2-part-2",
+            "title": "Half-Life 2",
+            "gameId": "steam-220",
+            "category": "games"
+          }
+        ]
+      },
+      "favorite-1-3": {
+        "title": "The Elder Scrolls (Morrowind, Oblivion, Skyrim)",
+        "items": [
+          {
+            "id": "favorite-1-3",
+            "title": "The Elder Scrolls III: Morrowind",
+            "gameId": "steam-22320",
+            "category": "games"
+          },
+          {
+            "id": "favorite-1-3-part-2",
+            "title": "The Elder Scrolls IV: Oblivion",
+            "gameId": "elder-scrolls-4-oblivion",
+            "category": "games"
+          },
+          {
+            "id": "favorite-1-3-part-3",
+            "title": "The Elder Scrolls V: Skyrim",
+            "gameId": "steam-72850",
+            "category": "games"
+          }
+        ]
+      },
+      "favorite-1-4": {
+        "title": "Counter-Strike",
+        "items": [
+          {
+            "id": "favorite-1-4",
+            "title": "Counter-Strike",
+            "gameId": "steam-10",
+            "category": "games"
+          }
+        ]
+      },
+      "favorite-1-5": {
+        "title": "Baldur’s Gate 2",
+        "items": [
+          {
+            "id": "favorite-1-5",
+            "title": "Baldur’s Gate II: Shadows of Amn",
+            "gameId": "baldurs-gate-2",
+            "category": "games"
+          }
+        ]
+      },
+      "favorite-1-6": {
+        "title": "Dark Souls",
+        "items": [
+          {
+            "id": "favorite-1-6",
+            "title": "Dark Souls",
+            "gameId": "steam-211420",
+            "category": "games"
+          }
+        ]
+      },
+      "favorite-1-7": {
+        "title": "Red Dead Redemption",
+        "items": [
+          {
+            "id": "favorite-1-7",
+            "title": "Red Dead Redemption",
+            "gameId": "red-dead-redemption",
+            "category": "games"
+          }
+        ]
+      },
+      "favorite-1-8": {
+        "title": "System Shock 2",
+        "items": [
+          {
+            "id": "favorite-1-8",
+            "title": "System Shock 2",
+            "gameId": "system-shock-2",
+            "category": "games"
+          }
+        ]
+      },
+      "favorite-1-9": {
+        "title": "Mass Effect 1 & 2",
+        "items": [
+          {
+            "id": "favorite-1-9",
+            "title": "Mass Effect",
+            "gameId": "mass-effect-1",
+            "category": "games"
+          },
+          {
+            "id": "favorite-1-9-part-2",
+            "title": "Mass Effect 2",
+            "gameId": "mass-effect-2",
+            "category": "games"
+          }
+        ]
+      },
+      "favorite-1-10": {
+        "title": "Final Fantasy 6",
+        "items": [
+          {
+            "id": "favorite-1-10",
+            "title": "Final Fantasy VI",
+            "gameId": "ff-vi",
+            "category": "games"
+          }
+        ]
+      },
+      "favorite-2-1": {
+        "title": "World of Goo",
+        "items": [
+          {
+            "id": "favorite-2-1",
+            "title": "World of Goo",
+            "gameId": "world-of-goo",
+            "category": "indie"
+          }
+        ]
+      },
+      "favorite-2-2": {
+        "title": "LOOM",
+        "items": [
+          {
+            "id": "favorite-2-2",
+            "title": "LOOM",
+            "gameId": "steam-32340",
+            "category": "indie"
+          }
+        ]
+      },
+      "favorite-2-3": {
+        "title": "Dark Castle",
+        "items": [
+          {
+            "id": "favorite-2-3",
+            "title": "Dark Castle",
+            "gameId": "dark-castle",
+            "category": "indie"
+          }
+        ]
+      },
+      "favorite-2-4": {
+        "title": "Braid",
+        "items": [
+          {
+            "id": "favorite-2-4",
+            "title": "Braid",
+            "gameId": "braid",
+            "category": "indie"
+          }
+        ]
+      },
+      "favorite-2-5": {
+        "title": "The Battle for Wesnoth",
+        "items": [
+          {
+            "id": "favorite-2-5",
+            "title": "The Battle for Wesnoth",
+            "gameId": "steam-599390",
+            "category": "indie"
+          }
+        ]
+      }
+    }
   },
   "games": [
     {
@@ -61,7 +412,7 @@
         "source": "https://store.steampowered.com/app/1903340/",
         "asOf": "2026-12-30"
       },
-      "pitch": "Tactical party combat, a tightly told story and a distinctive fantasy world. A strong fit after Baldur’s Gate 3.",
+      "pitch": "I’d start here because you gave Baldur’s Gate 3 five stars and loved learning enemy patterns in Dark Souls. You can spend ages fine-tuning your party, then have to time a parry yourself while the enemy takes its turn.",
       "edition": {
         "name": "Standard edition",
         "reason": "Start with the full base game; compare the deluxe extras before paying more.",
@@ -78,7 +429,7 @@
         "asOf": "2026-12-30",
         "expires": "2027-01-04"
       },
-      "featured": true
+      "artwork": "assets/covers/steam-1903340.jpg"
     },
     {
       "id": "steam-1245620",
@@ -98,7 +449,7 @@
         "source": "https://store.steampowered.com/app/1245620/",
         "asOf": "2026-12-30"
       },
-      "pitch": "An expansive, rewarding world for exploration-first players who enjoy a demanding combat system.",
+      "pitch": "I’d put this first for you. You loved wandering through Breath of the Wild but rarely felt in danger. Here you can ride off in another direction when a boss keeps killing you, then come back with a different weapon and a better plan.",
       "edition": {
         "name": "Shadow of the Erdtree Edition",
         "reason": "Includes the base game and major story expansion. Skip the cosmetic and digital extras unless you want them.",
@@ -115,7 +466,10 @@
         "asOf": "2026-12-30",
         "expires": "2027-01-04"
       },
-      "watchCategory": "To try"
+      "watchCategory": "To try",
+      "artwork": "assets/covers/steam-1245620.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=MUV5dqaumHE",
+      "videoLabel": "Gameplay / trailer"
     },
     {
       "id": "steam-1771300",
@@ -135,14 +489,17 @@
         "source": "https://news.instant-gaming.com/en/articles/16985-hades-2-is-the-highest-rated-pc-game-of-2025-according-to-metacritic",
         "asOf": "2026-12-30"
       },
-      "pitch": "Immersive medieval role-playing, consequential choices and a grounded open world reminiscent of the freedom in Skyrim and Fallout.",
+      "pitch": "I’d recommend this for the same reason you still remember that ambush in Morrowind. You can learn a town’s routines, dress for a conversation and decide when to sneak in. I think you’ll enjoy how much preparation matters before you draw a sword.",
       "edition": {
         "name": "Compare the complete edition",
         "reason": "Look for the base game plus all story expansions rather than cosmetic extras; verify the current contents before buying.",
         "url": "https://store.steampowered.com/app/1771300/",
         "asOf": "2026-12-30"
       },
-      "watchCategory": "Research"
+      "watchCategory": "Research",
+      "artwork": "assets/covers/steam-1771300.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=7ynJN-HejlY",
+      "videoLabel": "Gameplay / trailer"
     },
     {
       "id": "steam-2679460",
@@ -162,7 +519,7 @@
         "source": "https://en.wikipedia.org/wiki/Metaphor:_ReFantazio",
         "asOf": "2026-12-30"
       },
-      "pitch": "Deep party-building and turn-based strategy, with political intrigue and strong character writing.",
+      "pitch": "I think you’ll enjoy experimenting with Archetypes for the same reason you kept restarting Baldur’s Gate II to get your build right. My hesitation is the calendar. You’ll have to budget your days between dungeon runs and getting to know your companions.",
       "edition": {
         "name": "Standard edition",
         "reason": "The pricier editions mainly add costumes, music or a guidebook; the standard edition is the gameplay-first choice.",
@@ -178,7 +535,8 @@
         "url": "https://store.steampowered.com/app/2679460/",
         "asOf": "2026-12-30",
         "expires": "2027-01-04"
-      }
+      },
+      "artwork": "assets/covers/steam-2679460.jpg"
     },
     {
       "id": "steam-1091500",
@@ -198,7 +556,7 @@
         "source": "https://en.wikipedia.org/wiki/Cyberpunk_2077:_Phantom_Liberty",
         "asOf": "2026-12-30"
       },
-      "pitch": "A stretch beyond the five-year window: the 2023 expansion and major gameplay overhaul make this worth revisiting.",
+      "pitch": "I’d play this with Phantom Liberty. You liked the humor and settlement building in Fallout 4 and the freedom to improvise in Deus Ex. I think you’ll enjoy building a character who can get through a dangerous situation by hacking, sneaking or shooting.",
       "edition": {
         "name": "Ultimate Edition",
         "reason": "Includes the base game and Phantom Liberty story expansion.",
@@ -215,7 +573,10 @@
         "asOf": "2026-12-30",
         "expires": null
       },
-      "watchCategory": "Research"
+      "watchCategory": "Research",
+      "artwork": "assets/covers/steam-1091500.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=UnA7tepsc7s",
+      "videoLabel": "Gameplay / trailer"
     },
     {
       "id": "steam-2677660",
@@ -235,7 +596,7 @@
         "source": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Great_Circle",
         "asOf": "2026-12-30"
       },
-      "pitch": "A change of pace: exploration, creative stealth, cinematic storytelling and puzzles rather than another giant RPG.",
+      "pitch": "I’m recommending this for the same reason you enjoyed Red Dead Redemption 2. You can get swept up in the story and spend time poking around a gorgeous world. I’d go in for the stealth and puzzles, since you missed the tactical depth of an RPG in Red Dead.",
       "edition": {
         "name": "Premium Edition",
         "reason": "Adds The Order of Giants story DLC as well as the digital artbook and outfit.",
@@ -251,7 +612,8 @@
         "url": "https://store.steampowered.com/app/2677660/",
         "asOf": "2026-12-30",
         "expires": "2027-01-04"
-      }
+      },
+      "artwork": "assets/covers/steam-2677660.jpg"
     },
     {
       "id": "witcher-4",
@@ -263,7 +625,7 @@
       ],
       "kind": "candidate",
       "release": "upcoming",
-      "pitch": "A potential long-term pick for a story-rich open-world RPG.",
+      "pitch": "I’d keep an eye on this for the writing and the chance to wander. I’m especially interested in whether your choices on a small quest can change what happens much later, the kind of consequence you look for in an RPG.",
       "releaseWindow": "2028 target",
       "releaseSource": "https://www.cdprojekt.com/en/media/news/cd-projekt-red-wraps-up-the-first-half-of-2026/",
       "storeUrl": "https://www.thewitcher.com/",
@@ -272,7 +634,11 @@
         "reason": "No need to preorder; compare story expansion plans after editions are confirmed.",
         "url": "https://www.thewitcher.com/",
         "asOf": "2026-12-30"
-      }
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=54dabgZJ5YA",
+      "videoLabel": "Cinematic reveal trailer",
+      "artwork": "assets/covers/witcher-4.jpg",
+      "artworkNote": "Official reveal trailer still"
     },
     {
       "id": "witcher-3-songs",
@@ -284,10 +650,12 @@
       ],
       "kind": "candidate",
       "release": "upcoming",
-      "pitch": "An upcoming expansion for The Witcher 3; consider only if you want to return to that world.",
+      "pitch": "I’d consider this if you get caught up in The Witcher 3’s world. You rarely finish a game twice, so a new story in a familiar setting could be a good reason to return.",
       "releaseWindow": "2027 target",
       "releaseSource": "https://www.cdprojekt.com/en/media/news/cd-projekt-red-wraps-up-the-first-half-of-2026/",
-      "storeUrl": "https://www.thewitcher.com/"
+      "storeUrl": "https://www.thewitcher.com/",
+      "artwork": "assets/covers/witcher-3-remastered.jpg",
+      "artworkNote": "Series artwork · The Witcher 3"
     },
     {
       "id": "steam-72850",
@@ -304,7 +672,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 72850,
-      "storeUrl": "https://store.steampowered.com/app/72850/"
+      "storeUrl": "https://store.steampowered.com/app/72850/",
+      "artwork": "assets/covers/steam-72850.jpg"
     },
     {
       "id": "steam-377160",
@@ -329,7 +698,8 @@
         "asOf": "2026-12-30"
       },
       "watchCategory": "Remakes / replay",
-      "note": "Replay with all expansions and popular graphics mods."
+      "note": "Replay with all expansions and popular graphics mods.",
+      "artwork": "assets/covers/steam-377160.jpg"
     },
     {
       "id": "steam-1086940",
@@ -353,7 +723,8 @@
         "platform": "PC",
         "source": "https://store.steampowered.com/app/1086940/",
         "asOf": "2026-12-30"
-      }
+      },
+      "artwork": "assets/covers/steam-1086940.jpg"
     },
     {
       "id": "steam-211420",
@@ -369,7 +740,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 211420,
-      "storeUrl": "https://store.steampowered.com/app/211420/"
+      "storeUrl": "https://store.steampowered.com/app/211420/",
+      "artwork": "assets/covers/steam-211420.jpg"
     },
     {
       "id": "steam-1174180",
@@ -393,7 +765,8 @@
         "platform": "PC",
         "source": "https://store.steampowered.com/app/1174180/",
         "asOf": "2026-12-30"
-      }
+      },
+      "artwork": "assets/covers/steam-1174180.jpg"
     },
     {
       "id": "steam-47810",
@@ -410,7 +783,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 47810,
-      "storeUrl": "https://store.steampowered.com/app/47810/"
+      "storeUrl": "https://store.steampowered.com/app/47810/",
+      "artwork": "assets/covers/steam-47810.jpg"
     },
     {
       "id": "steam-236430",
@@ -426,7 +800,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 236430,
-      "storeUrl": "https://store.steampowered.com/app/236430/"
+      "storeUrl": "https://store.steampowered.com/app/236430/",
+      "artwork": "assets/covers/steam-236430.jpg"
     },
     {
       "id": "steam-8930",
@@ -443,7 +818,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 8930,
-      "storeUrl": "https://store.steampowered.com/app/8930/"
+      "storeUrl": "https://store.steampowered.com/app/8930/",
+      "artwork": "assets/covers/steam-8930.jpg"
     },
     {
       "id": "steam-238010",
@@ -460,7 +836,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 238010,
-      "storeUrl": "https://store.steampowered.com/app/238010/"
+      "storeUrl": "https://store.steampowered.com/app/238010/",
+      "artwork": "assets/covers/steam-238010.jpg"
     },
     {
       "id": "steam-291650",
@@ -477,7 +854,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 291650,
-      "storeUrl": "https://store.steampowered.com/app/291650/"
+      "storeUrl": "https://store.steampowered.com/app/291650/",
+      "artwork": "assets/covers/steam-291650.jpg"
     },
     {
       "id": "steam-6910",
@@ -494,7 +872,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 6910,
-      "storeUrl": "https://store.steampowered.com/app/6910/"
+      "storeUrl": "https://store.steampowered.com/app/6910/",
+      "artwork": "assets/covers/steam-6910.jpg"
     },
     {
       "id": "ff-vi",
@@ -511,7 +890,10 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "watchCategory": "Oldies",
-      "note": "Find the US version."
+      "note": "Find the US version.",
+      "artwork": "assets/covers/ff-vi.jpg",
+      "artworkSource": "https://en.wikipedia.org/wiki/Final_Fantasy_VI",
+      "artworkFit": "contain"
     },
     {
       "id": "steam-41500",
@@ -527,7 +909,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 41500,
-      "storeUrl": "https://store.steampowered.com/app/41500/"
+      "storeUrl": "https://store.steampowered.com/app/41500/",
+      "artwork": "assets/covers/steam-41500.jpg"
     },
     {
       "id": "steam-22320",
@@ -544,7 +927,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 22320,
-      "storeUrl": "https://store.steampowered.com/app/22320/"
+      "storeUrl": "https://store.steampowered.com/app/22320/",
+      "artwork": "assets/covers/steam-22320.jpg"
     },
     {
       "id": "steam-837470",
@@ -561,7 +945,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 837470,
-      "storeUrl": "https://store.steampowered.com/app/837470/"
+      "storeUrl": "https://store.steampowered.com/app/837470/",
+      "artwork": "assets/covers/steam-837470.jpg"
     },
     {
       "id": "steam-7670",
@@ -578,7 +963,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 7670,
-      "storeUrl": "https://store.steampowered.com/app/7670/"
+      "storeUrl": "https://store.steampowered.com/app/7670/",
+      "artwork": "assets/covers/steam-7670.jpg"
     },
     {
       "id": "steam-8870",
@@ -595,7 +981,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 8870,
-      "storeUrl": "https://store.steampowered.com/app/8870/"
+      "storeUrl": "https://store.steampowered.com/app/8870/",
+      "artwork": "assets/covers/steam-8870.jpg"
     },
     {
       "id": "steam-435150",
@@ -612,7 +999,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 435150,
-      "storeUrl": "https://store.steampowered.com/app/435150/"
+      "storeUrl": "https://store.steampowered.com/app/435150/",
+      "artwork": "assets/covers/steam-435150.jpg"
     },
     {
       "id": "steam-620",
@@ -628,7 +1016,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 620,
-      "storeUrl": "https://store.steampowered.com/app/620/"
+      "storeUrl": "https://store.steampowered.com/app/620/",
+      "artwork": "assets/covers/steam-620.jpg"
     },
     {
       "id": "steam-413150",
@@ -644,7 +1033,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 413150,
-      "storeUrl": "https://store.steampowered.com/app/413150/"
+      "storeUrl": "https://store.steampowered.com/app/413150/",
+      "artwork": "assets/covers/steam-413150.jpg"
     },
     {
       "id": "steam-4560",
@@ -660,7 +1050,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 4560,
-      "storeUrl": "https://store.steampowered.com/app/4560/"
+      "storeUrl": "https://store.steampowered.com/app/4560/",
+      "artwork": "assets/covers/steam-4560.jpg"
     },
     {
       "id": "steam-32340",
@@ -676,7 +1067,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 32340,
-      "storeUrl": "https://store.steampowered.com/app/32340/"
+      "storeUrl": "https://store.steampowered.com/app/32340/",
+      "artwork": "assets/covers/steam-32340.jpg"
     },
     {
       "id": "steam-632470",
@@ -699,7 +1091,11 @@
         "platform": "PC · The Final Cut",
         "source": "https://en.wikipedia.org/wiki/Disco_Elysium",
         "asOf": "2026-12-30"
-      }
+      },
+      "artwork": "assets/covers/steam-632470.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=I4lANeHB8cE",
+      "videoLabel": "Gameplay / trailer",
+      "pitch": "I’d give this another look for the writing. You said Fallout 4 got you to listen to dialogue you might normally skip. Here your own skills interrupt conversations with advice, and I think you’ll enjoy deciding which voices to trust."
     },
     {
       "id": "steam-914710",
@@ -715,7 +1111,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 914710,
-      "storeUrl": "https://store.steampowered.com/app/914710/"
+      "storeUrl": "https://store.steampowered.com/app/914710/",
+      "artwork": "assets/covers/steam-914710.jpg"
     },
     {
       "id": "steam-400",
@@ -731,23 +1128,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 400,
-      "storeUrl": "https://store.steampowered.com/app/400/"
-    },
-    {
-      "id": "steam-240",
-      "title": "Counter-Strike: Source",
-      "year": 2004,
-      "genres": [
-        "Shooter"
-      ],
-      "kind": "played",
-      "release": "released",
-      "hours": 1.9833333333333334,
-      "playtimeLabel": "119 min",
-      "platform": "Steam",
-      "playedSource": "User-provided Steam games page, 2026-12-30",
-      "steamAppId": 240,
-      "storeUrl": "https://store.steampowered.com/app/240/"
+      "storeUrl": "https://store.steampowered.com/app/400/",
+      "artwork": "assets/covers/steam-400.jpg"
     },
     {
       "id": "witcher-3-remastered",
@@ -763,7 +1145,17 @@
       "playtimeLabel": "96 min",
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
-      "watchCategory": "To try"
+      "watchCategory": "To try",
+      "artwork": "assets/covers/witcher-3-remastered.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=1-l29HlKkXU",
+      "videoLabel": "Wild Hunt launch cinematic",
+      "score": {
+        "value": 94,
+        "platform": "Highest reported",
+        "source": "https://www.videogameschronicle.com/news/the-witcher-3-remastered-is-now-the-highest-scoring-game-of-2026-on-metacritic/",
+        "asOf": "2026-12-30"
+      },
+      "pitch": "I’d go back for the side quests. You remember the people in Baldur’s Gate II and the freedom to wander in Skyrim. I think you’ll enjoy following a seemingly routine monster hunt and finding out why the people involved disagree about what really happened."
     },
     {
       "id": "steam-220",
@@ -779,7 +1171,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 220,
-      "storeUrl": "https://store.steampowered.com/app/220/"
+      "storeUrl": "https://store.steampowered.com/app/220/",
+      "artwork": "assets/covers/steam-220.jpg"
     },
     {
       "id": "everquest-free",
@@ -793,7 +1186,10 @@
       "hours": 0.6,
       "playtimeLabel": "36 min",
       "platform": "Steam",
-      "playedSource": "User-provided Steam games page, 2026-12-30"
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "artwork": "assets/covers/everquest-free.jpg",
+      "artworkSource": "https://en.wikipedia.org/wiki/EverQuest",
+      "artworkFit": "contain"
     },
     {
       "id": "steam-3830",
@@ -809,7 +1205,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 3830,
-      "storeUrl": "https://store.steampowered.com/app/3830/"
+      "storeUrl": "https://store.steampowered.com/app/3830/",
+      "artwork": "assets/covers/steam-3830.jpg"
     },
     {
       "id": "steam-32380",
@@ -826,7 +1223,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 32380,
-      "storeUrl": "https://store.steampowered.com/app/32380/"
+      "storeUrl": "https://store.steampowered.com/app/32380/",
+      "artwork": "assets/covers/steam-32380.jpg"
     },
     {
       "id": "steam-40800",
@@ -842,23 +1240,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 40800,
-      "storeUrl": "https://store.steampowered.com/app/40800/"
-    },
-    {
-      "id": "steam-280",
-      "title": "Half-Life: Source",
-      "year": 2004,
-      "genres": [
-        "Shooter"
-      ],
-      "kind": "played",
-      "release": "released",
-      "hours": 0.21666666666666667,
-      "playtimeLabel": "13 min",
-      "platform": "Steam",
-      "playedSource": "User-provided Steam games page, 2026-12-30",
-      "steamAppId": 280,
-      "storeUrl": "https://store.steampowered.com/app/280/"
+      "storeUrl": "https://store.steampowered.com/app/40800/",
+      "artwork": "assets/covers/steam-40800.jpg"
     },
     {
       "id": "steam-107100",
@@ -874,7 +1257,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 107100,
-      "storeUrl": "https://store.steampowered.com/app/107100/"
+      "storeUrl": "https://store.steampowered.com/app/107100/",
+      "artwork": "assets/covers/steam-107100.jpg"
     },
     {
       "id": "steam-48000",
@@ -891,7 +1275,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 48000,
-      "storeUrl": "https://store.steampowered.com/app/48000/"
+      "storeUrl": "https://store.steampowered.com/app/48000/",
+      "artwork": "assets/covers/steam-48000.jpg"
     },
     {
       "id": "steam-6030",
@@ -907,7 +1292,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 6030,
-      "storeUrl": "https://store.steampowered.com/app/6030/"
+      "storeUrl": "https://store.steampowered.com/app/6030/",
+      "artwork": "assets/covers/steam-6030.jpg"
     },
     {
       "id": "steam-7650",
@@ -924,7 +1310,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 7650,
-      "storeUrl": "https://store.steampowered.com/app/7650/"
+      "storeUrl": "https://store.steampowered.com/app/7650/",
+      "artwork": "assets/covers/steam-7650.jpg"
     },
     {
       "id": "steam-10",
@@ -940,7 +1327,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 10,
-      "storeUrl": "https://store.steampowered.com/app/10/"
+      "storeUrl": "https://store.steampowered.com/app/10/",
+      "artwork": "assets/covers/steam-10.jpg"
     },
     {
       "id": "steam-2300",
@@ -956,7 +1344,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 2300,
-      "storeUrl": "https://store.steampowered.com/app/2300/"
+      "storeUrl": "https://store.steampowered.com/app/2300/",
+      "artwork": "assets/covers/steam-2300.jpg"
     },
     {
       "id": "steam-57300",
@@ -972,7 +1361,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 57300,
-      "storeUrl": "https://store.steampowered.com/app/57300/"
+      "storeUrl": "https://store.steampowered.com/app/57300/",
+      "artwork": "assets/covers/steam-57300.jpg"
     },
     {
       "id": "steam-209830",
@@ -988,7 +1378,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 209830,
-      "storeUrl": "https://store.steampowered.com/app/209830/"
+      "storeUrl": "https://store.steampowered.com/app/209830/",
+      "artwork": "assets/covers/steam-209830.jpg"
     },
     {
       "id": "steam-32400",
@@ -1004,7 +1395,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 32400,
-      "storeUrl": "https://store.steampowered.com/app/32400/"
+      "storeUrl": "https://store.steampowered.com/app/32400/",
+      "artwork": "assets/covers/steam-32400.jpg"
     },
     {
       "id": "steam-204060",
@@ -1020,7 +1412,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 204060,
-      "storeUrl": "https://store.steampowered.com/app/204060/"
+      "storeUrl": "https://store.steampowered.com/app/204060/",
+      "artwork": "assets/covers/steam-204060.jpg"
     },
     {
       "id": "steam-599390",
@@ -1037,7 +1430,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 599390,
-      "storeUrl": "https://store.steampowered.com/app/599390/"
+      "storeUrl": "https://store.steampowered.com/app/599390/",
+      "artwork": "assets/covers/steam-599390.jpg"
     },
     {
       "id": "steam-70",
@@ -1053,7 +1447,8 @@
       "platform": "Steam",
       "playedSource": "User-provided Steam games page, 2026-12-30",
       "steamAppId": 70,
-      "storeUrl": "https://store.steampowered.com/app/70/"
+      "storeUrl": "https://store.steampowered.com/app/70/",
+      "artwork": "assets/covers/steam-70.jpg"
     },
     {
       "id": "zelda-botw",
@@ -1067,8 +1462,11 @@
       "release": "released",
       "hours": null,
       "platform": "Switch",
-      "playedSource": "Previously discussed play; hours and favorites not confirmed.",
-      "watchCategory": "To try"
+      "playedSource": "Previously discussed play; hours not confirmed.",
+      "watchCategory": "To try",
+      "artwork": "assets/covers/zelda-botw.jpg",
+      "artworkSource": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild",
+      "artworkFit": "contain"
     },
     {
       "id": "zelda-totk",
@@ -1082,8 +1480,18 @@
       "release": "released",
       "hours": null,
       "platform": "Switch",
-      "playedSource": "Previously discussed play; hours and favorites not confirmed.",
-      "watchCategory": "Research"
+      "playedSource": "Previously discussed play; hours not confirmed.",
+      "watchCategory": "Research",
+      "artwork": "assets/covers/zelda-totk.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=2SNF4M_v7wc",
+      "videoLabel": "Gameplay / trailer",
+      "score": {
+        "value": 96,
+        "platform": "Nintendo Switch",
+        "source": "https://www.dekudeals.com/items/the-legend-of-zelda-tears-of-the-kingdom",
+        "asOf": "2026-12-30"
+      },
+      "pitch": "I think you’ll have the most fun treating the world as a place to experiment. You loved roaming Hyrule in Breath of the Wild. This time you can build a vehicle out of whatever’s nearby or find your own way over an obstacle. I’d pick it for that freedom over the challenge."
     },
     {
       "id": "steam-719040",
@@ -1119,7 +1527,11 @@
         "platform": "PC",
         "source": "https://gamefaqs.gamespot.com/pc/197395-wasteland-3/reviews",
         "asOf": "2026-12-30"
-      }
+      },
+      "artwork": "assets/covers/steam-719040.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=YGSPq-K1khE",
+      "videoLabel": "Gameplay / trailer",
+      "pitch": "I’d try this for the decisions you loved in Divinity. You get to build a squad, spend action points on positioning and attacks, and decide who gets the upper hand in a fight. I think the dark humor will land with you too."
     },
     {
       "id": "steam-1145360",
@@ -1139,6 +1551,34 @@
         "platform": "PC",
         "source": "https://en.wikipedia.org/wiki/Hades_(video_game)",
         "asOf": "2026-12-30"
+      },
+      "artwork": "assets/covers/steam-1145360.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=Bz8l935Bv0Y",
+      "videoLabel": "Gameplay / trailer",
+      "pitch": "I’d start with Hades before the sequel. You enjoy experimenting with builds and learning enemy patterns. The test for you is whether hearing what the characters have to say when you get back home makes you want to head out again."
+    },
+    {
+      "id": "steam-367520",
+      "title": "Hollow Knight",
+      "year": 2017,
+      "genres": [
+        "Action",
+        "Metroidvania"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "steamAppId": 367520,
+      "storeUrl": "https://store.steampowered.com/app/367520/",
+      "watchCategory": "To try",
+      "pitch": "I’d try this for the mystery you loved in Dark Souls. You can lose yourself in a region, find a new ability and suddenly see a way through a passage you passed hours ago. I’d expect the platforming to test your patience as much as the bosses.",
+      "artwork": "assets/covers/steam-367520.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=Y2amTl5lBYM",
+      "videoLabel": "Gameplay / trailer",
+      "score": {
+        "value": 87,
+        "platform": "PC",
+        "source": "https://en.wikipedia.org/wiki/Hollow_Knight",
+        "asOf": "2026-12-30"
       }
     },
     {
@@ -1149,7 +1589,7 @@
         "Action",
         "Metroidvania"
       ],
-      "kind": "candidate",
+      "kind": "played",
       "release": "released",
       "steamAppId": 1030300,
       "storeUrl": "https://store.steampowered.com/app/1030300/",
@@ -1159,7 +1599,9 @@
         "platform": "PC",
         "source": "https://news.instant-gaming.com/en/articles/16985-hades-2-is-the-highest-rated-pc-game-of-2025-according-to-metacritic",
         "asOf": "2026-12-30"
-      }
+      },
+      "playedSource": "User reported playing",
+      "artwork": "assets/covers/steam-1030300.jpg"
     },
     {
       "id": "steam-2623190",
@@ -1179,28 +1621,11 @@
         "platform": "PC",
         "source": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_IV:_Oblivion_Remastered",
         "asOf": "2026-12-30"
-      }
-    },
-    {
-      "id": "steam-489830",
-      "title": "The Elder Scrolls V: Skyrim Special Edition",
-      "year": 2016,
-      "genres": [
-        "RPG",
-        "Open world"
-      ],
-      "kind": "candidate",
-      "release": "released",
-      "steamAppId": 489830,
-      "storeUrl": "https://store.steampowered.com/app/489830/",
-      "edition": {
-        "name": "Special Edition + selected graphics mods",
-        "reason": "User wants a replay with popular visual mods. Verify Anniversary Upgrade contents, mod compatibility and existing DLC before buying.",
-        "url": "https://store.steampowered.com/app/489830/",
-        "asOf": "2026-12-30"
       },
-      "watchCategory": "Remakes / replay",
-      "note": "Replay with popular graphics mods."
+      "artwork": "assets/covers/steam-2623190.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=kk5cymSWmqo",
+      "videoLabel": "Gameplay / trailer",
+      "pitch": "I’d make an exception for this one because you singled out Oblivion as a game you’d actually replay. The remaster gives you a reason to revisit that world. I’d go in expecting the familiar quests and keep an eye on whether the late-game difficulty holds up."
     },
     {
       "id": "bioshock-remake",
@@ -1215,7 +1640,11 @@
       "releaseWindow": "Early 2028",
       "releaseSource": "https://newsroom.2k.com/news/a-new-era-of-bioshock-begins-now",
       "storeUrl": "https://newsroom.2k.com/news/a-new-era-of-bioshock-begins-now",
-      "watchCategory": "Remakes / replay"
+      "watchCategory": "Remakes / replay",
+      "artwork": "assets/covers/bioshock-remake.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=pu-ofqVOFwU",
+      "videoLabel": "Official BioShock trailer",
+      "pitch": "I’d watch this for the atmosphere and the chance to explore Rapture again. You gave BioShock Infinite 2.5 stars, so I’d wait to see how much freedom the remake gives you to use the environment and solve problems your own way."
     },
     {
       "id": "elder-scrolls-6",
@@ -1230,7 +1659,11 @@
       "releaseWindow": "TBA",
       "releaseSource": "https://bethesda.net/en-US/news/a-note-from-bethesda-game-studios",
       "storeUrl": "https://bethesda.net/en-US/news/a-note-from-bethesda-game-studios",
-      "watchCategory": "Future"
+      "watchCategory": "Future",
+      "artwork": "assets/covers/elder-scrolls-6.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=OkFdqqyI8y4",
+      "videoLabel": "Official announcement teaser",
+      "pitch": "I’d watch this for the freedom to get sidetracked. You’ve played every entry since Morrowind, and Skyrim still pulls you back. I’m hoping the next game gives you a reason to rethink that stealth archer build late in the story."
     },
     {
       "id": "fallout-5",
@@ -1245,7 +1678,10 @@
       "releaseWindow": "TBA",
       "releaseSource": "https://bethesda.net/en-US/news/a-note-from-bethesda-game-studios",
       "storeUrl": "https://bethesda.net/en-US/news/a-note-from-bethesda-game-studios",
-      "watchCategory": "Future"
+      "watchCategory": "Future",
+      "artwork": "assets/covers/steam-377160.jpg",
+      "artworkNote": "Series artwork · Fallout 4",
+      "pitch": "I’d watch for a single-player story with the humor and freedom you loved in Fallout 4. I’m especially interested in whether a new game could give you more reasons to keep developing your settlements."
     },
     {
       "id": "divinity",
@@ -1261,7 +1697,11 @@
       "releaseSource": "https://larian.com/news/divinity-community-update-1_153",
       "storeUrl": "https://larian.com/news/divinity-community-update-1_153",
       "watchCategory": "Future",
-      "note": "Originally noted as DOS3 someday; Larian announced the new game as Divinity."
+      "videoUrl": "https://www.youtube.com/watch?v=oChJh43YbZw",
+      "videoLabel": "Reveal trailer",
+      "artwork": "assets/covers/divinity.jpg",
+      "artworkNote": "Official reveal trailer still",
+      "pitch": "I’d keep this at the top of your upcoming list. You said Original Sin 2 earned Larian your trust, and Baldur’s Gate 3 is your five-star game. I’m especially curious whether the next game can keep your builds feeling challenged all the way to the end."
     },
     {
       "id": "steam-1845910",
@@ -1275,9 +1715,18 @@
       "release": "released",
       "steamAppId": 1845910,
       "storeUrl": "https://www.ea.com/games/dragon-age/dragon-age-the-veilguard/news/release-date-preorders",
-      "pitch": "Formerly known as Dragon Age: Dreadwolf; released October 31, 2024.",
-      "watchCategory": "Future",
-      "note": "Originally listed as Dragon Age: Dreadwolf; released as The Veilguard."
+      "pitch": "I’d keep this on your list for the companions. You gave Dragon Age: Origins 3.5 stars and liked the characters in Mass Effect 2. My hesitation is the emphasis on real-time action when what you love most about party RPGs is planning everyone’s next move.",
+      "watchCategory": "To try",
+      "note": "Originally listed as Dragon Age: Dreadwolf; released as The Veilguard.",
+      "artwork": "assets/covers/steam-1845910.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=NdtmtuzICOI",
+      "videoLabel": "Gameplay / trailer",
+      "score": {
+        "value": 84,
+        "platform": "PS5",
+        "source": "https://www.radiotimes.com/technology/gaming/dragon-age-the-veilguard-review-round-up-what-do-the-critics-say/",
+        "asOf": "2026-12-30"
+      }
     },
     {
       "id": "super-mario-world",
@@ -1286,9 +1735,13 @@
       "genres": [
         "Platformer"
       ],
-      "kind": "candidate",
+      "kind": "played",
       "release": "released",
-      "watchCategory": "Oldies"
+      "watchCategory": "Oldies",
+      "playedSource": "User reported playing",
+      "artwork": "assets/covers/super-mario-world.jpg",
+      "artworkSource": "https://en.wikipedia.org/wiki/Super_Mario_World",
+      "artworkFit": "contain"
     },
     {
       "id": "zelda-link-past",
@@ -1297,9 +1750,13 @@
       "genres": [
         "Adventure"
       ],
-      "kind": "candidate",
+      "kind": "played",
       "release": "released",
-      "watchCategory": "Oldies"
+      "watchCategory": "Oldies",
+      "playedSource": "User reported playing",
+      "artwork": "assets/covers/zelda-link-past.jpg",
+      "artworkSource": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past",
+      "artworkFit": "contain"
     },
     {
       "id": "rock-roll-racing",
@@ -1308,9 +1765,13 @@
       "genres": [
         "Racing"
       ],
-      "kind": "candidate",
+      "kind": "played",
       "release": "released",
-      "watchCategory": "Oldies"
+      "watchCategory": "Oldies",
+      "playedSource": "User reported playing",
+      "artwork": "assets/covers/rock-roll-racing.jpg",
+      "artworkSource": "https://en.wikipedia.org/wiki/Rock_n%27_Roll_Racing",
+      "artworkFit": "contain"
     },
     {
       "id": "nba-jam",
@@ -1319,9 +1780,13 @@
       "genres": [
         "Sports"
       ],
-      "kind": "candidate",
+      "kind": "played",
       "release": "released",
-      "watchCategory": "Oldies"
+      "watchCategory": "Oldies",
+      "playedSource": "User reported playing",
+      "artwork": "assets/covers/nba-jam.jpg",
+      "artworkSource": "https://en.wikipedia.org/wiki/NBA_Jam_(1993_video_game)",
+      "artworkFit": "contain"
     },
     {
       "id": "chrono-trigger",
@@ -1331,9 +1796,13 @@
         "RPG",
         "Turn-based"
       ],
-      "kind": "candidate",
+      "kind": "played",
       "release": "released",
-      "watchCategory": "Oldies"
+      "watchCategory": "Oldies",
+      "playedSource": "User reported playing",
+      "artwork": "assets/covers/chrono-trigger.jpg",
+      "artworkSource": "https://en.wikipedia.org/wiki/Chrono_Trigger",
+      "artworkFit": "contain"
     },
     {
       "id": "super-metroid",
@@ -1343,9 +1812,13 @@
         "Action",
         "Metroidvania"
       ],
-      "kind": "candidate",
+      "kind": "played",
       "release": "released",
-      "watchCategory": "Oldies"
+      "watchCategory": "Oldies",
+      "playedSource": "User reported playing",
+      "artwork": "assets/covers/super-metroid.jpg",
+      "artworkSource": "https://en.wikipedia.org/wiki/Super_Metroid",
+      "artworkFit": "contain"
     },
     {
       "id": "donkey-kong-country",
@@ -1354,9 +1827,13 @@
       "genres": [
         "Platformer"
       ],
-      "kind": "candidate",
+      "kind": "played",
       "release": "released",
-      "watchCategory": "Oldies"
+      "watchCategory": "Oldies",
+      "playedSource": "User reported playing",
+      "artwork": "assets/covers/donkey-kong-country.jpg",
+      "artworkSource": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+      "artworkFit": "contain"
     },
     {
       "id": "secret-of-mana",
@@ -1365,9 +1842,13 @@
       "genres": [
         "Action RPG"
       ],
-      "kind": "candidate",
+      "kind": "played",
       "release": "released",
-      "watchCategory": "Oldies"
+      "watchCategory": "Oldies",
+      "playedSource": "User reported playing",
+      "artwork": "assets/covers/secret-of-mana.jpg",
+      "artworkSource": "https://en.wikipedia.org/wiki/Secret_of_Mana",
+      "artworkFit": "contain"
     },
     {
       "id": "steam-1145350",
@@ -1381,7 +1862,7 @@
       "kind": "candidate",
       "release": "released",
       "storeUrl": "https://store.steampowered.com/app/1145350/",
-      "pitch": "You already have Hades on your radar. Its sequel is a highly rated option for shorter sessions between epic RPGs.",
+      "pitch": "I think the combinations of weapons and divine boons could keep you tinkering for a long time. Since you usually lose steam on replays, I’d try Hades first and see how you feel about making a fresh build every run.",
       "edition": {
         "name": "Standard edition",
         "reason": "The base game includes the gameplay; the soundtrack is optional.",
@@ -1403,7 +1884,8 @@
         "asOf": "2026-12-30",
         "currency": "USD",
         "store": "Steam"
-      }
+      },
+      "artwork": "assets/covers/steam-1145350.jpg"
     },
     {
       "id": "steam-1627720",
@@ -1417,7 +1899,7 @@
       "kind": "candidate",
       "release": "released",
       "storeUrl": "https://store.steampowered.com/app/1627720/",
-      "pitch": "Your Dark Souls playtime makes this a natural candidate: challenging combat in a gothic story-driven world.",
+      "pitch": "I’d pick this for the part of Dark Souls that changed how you play games. You can learn a boss’s tells, then change the blade and handle of your weapon to see if a different combination helps you land the blows.",
       "edition": {
         "name": "Overture Bundle",
         "reason": "Includes the core game and the major Overture expansion.",
@@ -1439,7 +1921,8 @@
         "platform": "PC · launch score",
         "source": "https://www.gamespress.com/pl/Acclaimed-Souls-like-Lies-of-P-Reaches-1-Million-Units-Sold-Less-Than-",
         "asOf": "2026-12-30"
-      }
+      },
+      "artwork": "assets/covers/steam-1627720.jpg"
     },
     {
       "id": "steam-1569580",
@@ -1459,7 +1942,292 @@
         "source": "https://news.instant-gaming.com/en/articles/16985-hades-2-is-the-highest-rated-pc-game-of-2025-according-to-metacritic",
         "asOf": "2026-12-30"
       },
-      "pitch": "A deliberate genre stretch: acclaimed exploration and intricate puzzles, a good match for your time in Portal and Portal 2."
+      "pitch": "I’d try this for the way it turns exploration into a puzzle. You gave Portal four stars, and here you get to decide what room goes behind each door. I’m curious whether the mystery will keep you coming back when the house resets each morning.",
+      "artwork": "assets/covers/steam-1569580.jpg"
+    },
+    {
+      "id": "everquest-2",
+      "title": "EverQuest II",
+      "year": 2004,
+      "genres": [],
+      "kind": "played",
+      "release": "released",
+      "playedSource": "User’s all-time game list",
+      "artwork": "assets/covers/everquest-2.jpg",
+      "artworkSource": "https://store.steampowered.com/app/201230/"
+    },
+    {
+      "id": "elder-scrolls-4-oblivion",
+      "title": "The Elder Scrolls IV: Oblivion",
+      "year": 2006,
+      "genres": [],
+      "kind": "played",
+      "release": "released",
+      "playedSource": "User’s all-time game list",
+      "artwork": "assets/covers/elder-scrolls-4-oblivion.jpg",
+      "artworkSource": "https://store.steampowered.com/app/22330/"
+    },
+    {
+      "id": "baldurs-gate-2",
+      "title": "Baldur’s Gate II: Shadows of Amn",
+      "year": 2000,
+      "genres": [],
+      "kind": "played",
+      "release": "released",
+      "playedSource": "User’s all-time game list",
+      "artwork": "assets/covers/baldurs-gate-2.jpg",
+      "artworkSource": "https://en.wikipedia.org/wiki/Baldur%27s_Gate_II:_Shadows_of_Amn",
+      "artworkFit": "contain"
+    },
+    {
+      "id": "red-dead-redemption",
+      "title": "Red Dead Redemption",
+      "year": 2010,
+      "genres": [],
+      "kind": "played",
+      "release": "released",
+      "playedSource": "User’s all-time game list",
+      "artwork": "assets/covers/red-dead-redemption.jpg",
+      "artworkSource": "https://en.wikipedia.org/wiki/Red_Dead_Redemption",
+      "artworkFit": "contain"
+    },
+    {
+      "id": "system-shock-2",
+      "title": "System Shock 2",
+      "year": 1999,
+      "genres": [],
+      "kind": "played",
+      "release": "released",
+      "playedSource": "User’s all-time game list",
+      "artwork": "assets/covers/system-shock-2.jpg",
+      "artworkSource": "https://en.wikipedia.org/wiki/System_Shock_2",
+      "artworkFit": "contain"
+    },
+    {
+      "id": "mass-effect-1",
+      "title": "Mass Effect",
+      "year": 2007,
+      "genres": [],
+      "kind": "played",
+      "release": "released",
+      "playedSource": "User’s all-time game list",
+      "artwork": "assets/covers/mass-effect-1.jpg",
+      "artworkSource": "https://en.wikipedia.org/wiki/Mass_Effect_(video_game)",
+      "artworkFit": "contain"
+    },
+    {
+      "id": "mass-effect-2",
+      "title": "Mass Effect 2",
+      "year": 2010,
+      "genres": [],
+      "kind": "played",
+      "release": "released",
+      "playedSource": "User’s all-time game list",
+      "artwork": "assets/covers/mass-effect-2.jpg",
+      "artworkSource": "https://en.wikipedia.org/wiki/Mass_Effect_2",
+      "artworkFit": "contain"
+    },
+    {
+      "id": "world-of-goo",
+      "title": "World of Goo",
+      "year": 2008,
+      "genres": [],
+      "kind": "played",
+      "release": "released",
+      "playedSource": "User’s all-time game list",
+      "artwork": "assets/covers/world-of-goo.jpg",
+      "artworkSource": "https://store.steampowered.com/app/22000/"
+    },
+    {
+      "id": "dark-castle",
+      "title": "Dark Castle",
+      "year": 1986,
+      "genres": [],
+      "kind": "played",
+      "release": "released",
+      "playedSource": "User’s all-time game list",
+      "artwork": "assets/covers/dark-castle.jpg",
+      "artworkSource": "https://en.wikipedia.org/wiki/Dark_Castle",
+      "artworkFit": "contain"
+    },
+    {
+      "id": "braid",
+      "title": "Braid",
+      "year": 2008,
+      "genres": [],
+      "kind": "played",
+      "release": "released",
+      "playedSource": "User’s all-time game list",
+      "artwork": "assets/covers/braid.jpg",
+      "artworkSource": "https://store.steampowered.com/app/26800/"
+    },
+    {
+      "id": "ultima-online",
+      "title": "Ultima Online",
+      "year": 1997,
+      "genres": [
+        "MMORPG"
+      ],
+      "kind": "played",
+      "release": "released",
+      "playedSource": "Added by Chase",
+      "storeUrl": "https://uo.com/",
+      "artwork": "assets/covers/ultima-online.jpg",
+      "artworkSource": "https://en.wikipedia.org/wiki/Ultima_Online",
+      "artworkFit": "contain"
+    },
+    {
+      "id": "steam-1043810",
+      "title": "Tactical Breach Wizards",
+      "year": 2024,
+      "genres": [
+        "Turn-based",
+        "Strategy",
+        "Puzzle"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "steamAppId": 1043810,
+      "storeUrl": "https://store.steampowered.com/app/1043810/",
+      "score": {
+        "value": 87,
+        "platform": "PC",
+        "source": "https://store.steampowered.com/app/1043810/",
+        "asOf": "2026-12-30"
+      },
+      "pitch": "I put this near the top because you loved using the environment in Divinity and you have a soft spot for Larian’s humor. Here you can try a ridiculous chain of spells to send someone out a window, rewind the turn and see if you can do it better.",
+      "edition": {
+        "name": "Standard edition",
+        "reason": "The base game includes the full campaign. The upgrade adds developer commentary and extras.",
+        "url": "https://store.steampowered.com/app/1043810/",
+        "asOf": "2026-12-30"
+      },
+      "artwork": "assets/covers/steam-1043810.jpg",
+      "artworkSource": "https://store.steampowered.com/app/1043810/",
+      "videoUrl": "https://www.youtube.com/watch?v=ugGx4J-7zg",
+      "videoLabel": "YouTube trailer"
+    },
+    {
+      "id": "steam-2186680",
+      "title": "Warhammer 40,000: Rogue Trader",
+      "year": 2023,
+      "genres": [
+        "RPG",
+        "Turn-based",
+        "Party-based"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "steamAppId": 2186680,
+      "storeUrl": "https://store.steampowered.com/app/2186680/",
+      "score": {
+        "value": 78,
+        "platform": "PC · reported score",
+        "source": "https://en.wikipedia.org/wiki/Warhammer_40,000:_Rogue_Trader_(video_game)",
+        "asOf": "2026-12-30"
+      },
+      "pitch": "I’d try this when you’re ready for another big party RPG. You wrote about how a single spell could decide an early fight in Baldur’s Gate II. Here I think you’ll enjoy working out where to put each companion and when to use their abilities to get an enemy out of cover.",
+      "edition": {
+        "name": "Base game + story expansions",
+        "reason": "The first season pass adds Void Shadows and Lex Imperialis. Season Pass 2 adds two more stories.",
+        "url": "https://store.steampowered.com/app/2186680/",
+        "asOf": "2026-12-30"
+      },
+      "artwork": "assets/covers/steam-2186680.jpg",
+      "artworkSource": "https://store.steampowered.com/app/2186680/",
+      "videoUrl": "https://www.youtube.com/watch?v=pM7NTyP8m7A",
+      "videoLabel": "YouTube trailer"
+    },
+    {
+      "id": "steam-480490",
+      "title": "Prey (2017)",
+      "year": 2017,
+      "genres": [
+        "Action RPG",
+        "Shooter",
+        "Exploration"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "steamAppId": 480490,
+      "storeUrl": "https://store.steampowered.com/app/480490/",
+      "score": {
+        "value": 82,
+        "platform": "PC · reported score",
+        "source": "https://de.wikipedia.org/wiki/Prey_(Computerspiel,_2017)",
+        "asOf": "2026-12-30"
+      },
+      "pitch": "I’m making an exception for this older game because of your Morrowind story about planning an ambush around someone’s routine. On Talos I you can use the same GLOO Cannon to immobilize an enemy or build a path up a wall. I think you’ll enjoy finding your own way into a locked room.",
+      "edition": {
+        "name": "Standard edition",
+        "reason": "Start with the Talos I campaign. Mooncrash is a separate replay-focused expansion.",
+        "url": "https://store.steampowered.com/app/480490/",
+        "asOf": "2026-12-30"
+      },
+      "artwork": "assets/covers/steam-480490.jpg",
+      "artworkSource": "https://store.steampowered.com/app/480490/",
+      "videoUrl": "https://www.youtube.com/watch?v=1hKTZGflqrc",
+      "videoLabel": "YouTube trailer"
+    },
+    {
+      "id": "steam-1449110",
+      "title": "The Outer Worlds 2",
+      "year": 2025,
+      "genres": [
+        "RPG",
+        "Shooter"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "steamAppId": 1449110,
+      "storeUrl": "https://store.steampowered.com/app/1449110/",
+      "score": {
+        "value": 81,
+        "platform": "PC · reported score",
+        "source": "https://www.gamemeca.com/en/view.php?gid=1767534",
+        "asOf": "2026-12-30"
+      },
+      "pitch": "I’d recommend this for the humor that drew you into Fallout 4 and the way your build can change a conversation. I’m less sold on the combat for you. The limited enemy variety could make it feel repetitive once you’ve settled on a favorite weapon.",
+      "edition": {
+        "name": "Premium Edition",
+        "reason": "Includes the two-part story expansion pass. Compare the price with the base game and pass separately.",
+        "url": "https://store.steampowered.com/app/1449110/",
+        "asOf": "2026-12-30"
+      },
+      "artwork": "assets/covers/steam-1449110.jpg",
+      "artworkSource": "https://store.steampowered.com/app/1449110/",
+      "videoUrl": "https://www.youtube.com/watch?v=EQ_PNu2c87A",
+      "videoLabel": "YouTube trailer"
+    },
+    {
+      "id": "steam-835960",
+      "title": "The Talos Principle 2",
+      "year": 2023,
+      "genres": [
+        "Puzzle",
+        "Exploration"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "steamAppId": 835960,
+      "storeUrl": "https://store.steampowered.com/app/835960/",
+      "score": {
+        "value": 88,
+        "platform": "PC",
+        "source": "https://store.steampowered.com/app/835960/",
+        "asOf": "2026-12-30"
+      },
+      "pitch": "I’d pick this for a break between RPGs. You liked Portal, and I think the chance to wander around a mysterious island and piece together its history will appeal to you too. You can finish the story and still have some seriously difficult puzzles left to tackle.",
+      "edition": {
+        "name": "Base game + Road to Elysium",
+        "reason": "The expansion adds three puzzle stories. The Deluxe Edition also includes the artbook and soundtrack.",
+        "url": "https://store.steampowered.com/app/835960/",
+        "asOf": "2026-12-30"
+      },
+      "artwork": "assets/covers/steam-835960.jpg",
+      "artworkSource": "https://store.steampowered.com/app/835960/",
+      "videoUrl": "https://www.youtube.com/watch?v=6slinvkF0Rs",
+      "videoLabel": "YouTube trailer"
     }
   ]
 }

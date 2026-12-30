@@ -1,0 +1,442 @@
+{
+  "version": 1,
+  "ratingScale": 5,
+  "watched": [
+    "steam-1245620",
+    "steam-632470",
+    "steam-719040",
+    "witcher-3-remastered",
+    "steam-1145360",
+    "steam-367520",
+    "steam-2623190",
+    "zelda-totk",
+    "steam-1091500",
+    "steam-1771300",
+    "steam-1845910"
+  ],
+  "upcoming": [
+    "elder-scrolls-6",
+    "bioshock-remake",
+    "divinity"
+  ],
+  "ratings": [
+    {
+      "id": "favorite-1-1",
+      "title": "EverQuest",
+      "category": "games",
+      "score": 4,
+      "gameId": "everquest-free",
+      "review": "I played EverQuest at launch. A friend and I were in high school and each bought a boxed copy on day one. I could hardly believe we were running around a 3D world with thousands of other players in the same game instance. I started a high elf enchanter and played for several months, never getting much past level 20. I spent a lot of my final hours in the Unrest dungeon. The sense of wonder never left me. I'm still not entirely sure why I stopped, though I never found a consistent group or guild, and the game felt brutally hard at the time.",
+      "screenshots": []
+    },
+    {
+      "id": "favorite-1-1-part-2",
+      "title": "EverQuest II",
+      "category": "games",
+      "score": 4,
+      "gameId": "everquest-2",
+      "review": "I probably played EverQuest II for around a thousand hours, although there was no way for me to keep track. I played it far more than the original EverQuest, and this was the game that really hooked me on MMOs. I played a dark elf inquisitor, a cleric, and made it to the level cap, which I think was 60 at the time.\n\nWhat hooked me was the people. I could consistently find groups to play with, build friendships, and eventually join guilds that I stayed with for years. I still occasionally dream about the game.\n\nMy biggest gripe was the combat. It rarely felt very strategic, and a lot of it came down to mashing the same buttons over and over. It was more fun in groups and raids, though even then it often meant figuring out one weird trick for a particular enemy. I missed the variety of strategic choices I could find in even the original Baldur’s Gate games.\n\nI stopped because of the time commitment. I was staying up late raiding while starting the first job of my career, and it didn't feel like a smart decision. Eventually, I quit cold turkey and never went back.",
+      "screenshots": [
+        "assets/reviews/b067c726189b500897d8930dc978d6182cdd81e13e1412e15b058c69ff30f0b4.png",
+        "assets/reviews/7f2f2a90e87a6e578b2c507aafab4ed8b2b60816400d5ca7b23bc7db8d7ec082.png",
+        "assets/reviews/a32a201e3cba2f296e9c7d7ecf916ffb8e97e1fbff1f08946919316ec82c8027.png"
+      ]
+    },
+    {
+      "id": "favorite-1-2",
+      "title": "Half-Life",
+      "category": "games",
+      "score": 4,
+      "gameId": "steam-70",
+      "review": "I played Half-Life when it came out, late in high school. It made amazing use of the 3D hardware that had just become available. What really captured me, though, was the story and pacing. The game kept you moving from one section to the next, keeping the action going and giving me a reason to stay engaged.\n\nHalf-Life and Half-Life 2 are probably the high point of my experience with single-player first-person shooters. The world-building was so good that I'd love to spend time in that world again if we ever get a great single-player Half-Life 3.",
+      "screenshots": []
+    },
+    {
+      "id": "favorite-1-2-part-2",
+      "title": "Half-Life 2",
+      "category": "games",
+      "score": 4.5,
+      "gameId": "steam-220",
+      "review": "Half-Life 2 took everything I loved about the original and brought it into the modern graphics era. The physics engine was an unbelievable experience at the time. It built on what Half-Life did so well and made nearly every part of it better.\n\nThe story moved even faster and kept me more engaged. Some of the music was amazing, and the first-person shooter controls felt incredibly tight. There were so many moments when I caught myself thinking, ‘I can't believe this is happening.’\n\nIt's an all-time banger. I'd recommend anyone play it, even today.",
+      "screenshots": []
+    },
+    {
+      "id": "favorite-1-3",
+      "title": "The Elder Scrolls III: Morrowind",
+      "category": "games",
+      "score": 4,
+      "gameId": "steam-22320",
+      "review": "Morrowind blew me away with how interactive its world could feel. I remember a quest involving an NPC whose comings and goings you could learn. You could wait for them to head to work the next morning and set up an ambush. The idea that you could plan around someone else's routine opened up a whole new level of interactivity for me.\n\nThe lore and writing were great. Like a lot of Bethesda games, it had balance issues late in the game. Even so, this was my introduction to the open-world single-player RPG, and it made me absolutely committed to playing every game in the series going forward. I've kept that commitment, and they just keep getting better for me.",
+      "screenshots": []
+    },
+    {
+      "id": "favorite-1-3-part-2",
+      "title": "The Elder Scrolls IV: Oblivion",
+      "category": "games",
+      "score": 4,
+      "gameId": "elder-scrolls-4-oblivion",
+      "review": "Oblivion was unbelievable. Maybe it just hit me at the right time, but coming off Morrowind I was completely ready to commit to another Elder Scrolls game, and it delivered.\n\nThere were definite balance issues, but the world was so immersive. At the time, it felt like the pinnacle of the series. Skyrim would eventually take that spot.\n\nIt's one of the few games I'd consider playing again, especially now that the remaster is out.",
+      "screenshots": []
+    },
+    {
+      "id": "favorite-1-3-part-3",
+      "title": "The Elder Scrolls V: Skyrim",
+      "category": "games",
+      "score": 4.5,
+      "gameId": "steam-72850",
+      "review": "Skyrim is amazing, and I've probably started more replays of it than of any other game. I'm just not much of a replay person, so I usually lose steam after about ten hours. I still remember my original playthrough as a stealth archer.\n\nLike a lot of Bethesda games, Skyrim can get wildly unbalanced by the end, especially if you're a power gamer. That's my main knock on it. If it could maintain this level of open-world freedom, lore, story, and quest design while keeping the difficulty balanced through the endgame, it would be close to perfect.\n\nI also spent more time experimenting with mods here than in any other game, and they did extend its life for me. Maybe I'd give it another go if it got a remaster with entirely new graphics. Either way, Skyrim will always have a special place in my heart.",
+      "screenshots": []
+    },
+    {
+      "id": "favorite-1-4",
+      "title": "Counter-Strike",
+      "category": "games",
+      "score": 4,
+      "gameId": "steam-10",
+      "review": "I think Counter-Strike came as a free download with Half-Life, or at least that's how I remember it. Somehow it seemed to be on every PC on my freshman floor in college. In 1999, we could have a deathmatch with 25 people who were all just down the hall.\n\nWe had high-speed internet for the first time, the game ran buttery smooth, and the controls, tactics, and level design were so tight. All of that coming together made for a once-in-a-lifetime gaming experience.\n\nI played off and on for years afterward, though never in a clan. I still remember some of those levels like the back of my hand. This was probably the peak of my ability at first-person shooters.",
+      "screenshots": []
+    },
+    {
+      "id": "favorite-1-5",
+      "title": "Baldur’s Gate II: Shadows of Amn",
+      "category": "games",
+      "score": 4,
+      "gameId": "baldurs-gate-2",
+      "review": "I didn't play Baldur's Gate II when it launched. I found it later, and it was my first foray into turn-based role-playing strategy games. It kicked off my love for what became my favorite genre. It may also be where I picked up the habit of restarting games a few times to get the right build and min-max my character.\n\nThe world and writing were top-notch, with some truly memorable characters. What really drew me in was the strategy. Especially at the lower levels, the spells and items you equipped and the way you approached a battle could determine whether you won or lost. That sense of difficulty early on really hooked me.\n\nThe old top-down graphics make it a little harder for me to go back to today. I'd be tempted to play it again if it got a remaster, and I'd still recommend it.",
+      "screenshots": []
+    },
+    {
+      "id": "favorite-1-6",
+      "title": "Dark Souls",
+      "category": "games",
+      "score": 4,
+      "gameId": "steam-211420",
+      "review": "Dark Souls was a real lightbulb moment for me as a gamer. Dying over and over until I figured out an enemy was part of the experience. Even the regular trash mobs could kill me if I wasn't paying attention. That was a completely new way for me to think about difficulty.\n\nI went from being wary of dying in games to actively looking for games that were both well balanced and very difficult. It's probably what started me playing new games on the second-highest difficulty right out of the gate.\n\nThe world, lore, game design, and art direction were wonderfully bizarre, and somehow it all pulled me in. So little was explained that even when I went online to research the lore, it seemed like nobody really knew what was going on. That mystery made the world feel incredibly immersive.",
+      "screenshots": []
+    },
+    {
+      "id": "favorite-1-7",
+      "title": "Red Dead Redemption",
+      "category": "games",
+      "score": 3.5,
+      "gameId": "red-dead-redemption",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "favorite-1-8",
+      "title": "System Shock 2",
+      "category": "games",
+      "score": null,
+      "gameId": "system-shock-2",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "favorite-1-9",
+      "title": "Mass Effect",
+      "category": "games",
+      "score": 3.5,
+      "gameId": "mass-effect-1",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "favorite-1-9-part-2",
+      "title": "Mass Effect 2",
+      "category": "games",
+      "score": 4,
+      "gameId": "mass-effect-2",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "favorite-1-10",
+      "title": "Final Fantasy VI",
+      "category": "games",
+      "score": 3.5,
+      "gameId": "ff-vi",
+      "review": "Final Fantasy VI is one of the few games on this list I've actually played through more than once. I beat it as a kid, then came back to it probably 30 years later and finished it again. The story kept me going all the way through.\n\nThe combat is nothing special compared with modern games, but the characters and writing really carry it. It probably helped that I could finish it in about 20 hours. That made completing a second playthrough much easier for me.",
+      "screenshots": []
+    },
+    {
+      "id": "favorite-2-1",
+      "title": "World of Goo",
+      "category": "indie",
+      "score": 3,
+      "gameId": "world-of-goo",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "favorite-2-2",
+      "title": "LOOM",
+      "category": "indie",
+      "score": 2.5,
+      "gameId": "steam-32340",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "favorite-2-3",
+      "title": "Dark Castle",
+      "category": "indie",
+      "score": 2,
+      "gameId": "dark-castle",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "favorite-2-4",
+      "title": "Braid",
+      "category": "indie",
+      "score": null,
+      "gameId": "braid",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "favorite-2-5",
+      "title": "The Battle for Wesnoth",
+      "category": "indie",
+      "score": 2.5,
+      "gameId": "steam-599390",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "game-steam-1174180",
+      "title": "Red Dead Redemption 2",
+      "category": "games",
+      "score": 4,
+      "gameId": "steam-1174180",
+      "review": "I played Red Dead Redemption 2 on the strength of the original, and it was even better in every way. The graphics are amazing, the story is great, and the characters are memorable. I wanted to upgrade my gaming rig to the max just to see how beautiful the world could look.\n\nMission-based games aren't quite my genre. I missed having a consequential system for gear, upgrades, and tactics. Even with Dead Eye, it felt more like a shooter. Still, it was an absolute blast.\n\nIt even got me thinking about trying Grand Theft Auto for the first time. I'd never played one of those games before.",
+      "screenshots": []
+    },
+    {
+      "id": "game-steam-377160",
+      "title": "Fallout 4",
+      "category": "games",
+      "score": 4.5,
+      "gameId": "steam-377160",
+      "review": "I think I played a little of Fallout 3, but I hadn't played the earlier games. Fallout 4 blew me away with its sense of humor and art direction. The story has a great opening hook, and I found myself really following what was happening. I sometimes skip dialogue when a game's story doesn't grab me, but here I wanted to hear it.\n\nLike other Bethesda games, it can get wildly unbalanced, especially if you're a power gamer or a min-maxer like I tend to be. I loved exploring the world and building out settlements. The mix of real-time combat and almost turn-based targeting felt unique.\n\nMy son recently discovered Fallout 4, which got me playing again. It's been a joy watching him have some of the same experiences and really get into the game. I love the Fallout world and the lore that's grown around it, and I hope we eventually get another single-player game in Fallout 5.",
+      "screenshots": []
+    },
+    {
+      "id": "game-steam-1086940",
+      "title": "Baldur's Gate 3",
+      "category": "games",
+      "score": 5,
+      "gameId": "steam-1086940",
+      "review": "Currently playing",
+      "screenshots": []
+    },
+    {
+      "id": "game-steam-47810",
+      "title": "Dragon Age: Origins - Ultimate Edition",
+      "category": "games",
+      "score": 3.5,
+      "gameId": "steam-47810",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "game-steam-236430",
+      "title": "DARK SOULS II",
+      "category": "games",
+      "score": 3,
+      "gameId": "steam-236430",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "game-steam-8930",
+      "title": "Sid Meier's Civilization V",
+      "category": "games",
+      "score": 2.5,
+      "gameId": "steam-8930",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "game-steam-238010",
+      "title": "Deus Ex: Human Revolution - Director's Cut",
+      "category": "games",
+      "score": 3.5,
+      "gameId": "steam-238010",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "game-steam-291650",
+      "title": "Pillars of Eternity",
+      "category": "games",
+      "score": 3.5,
+      "gameId": "steam-291650",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "game-steam-6910",
+      "title": "Deus Ex: Game of the Year Edition",
+      "category": "games",
+      "score": 4,
+      "gameId": "steam-6910",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "game-steam-41500",
+      "title": "Torchlight",
+      "category": "games",
+      "score": 2.5,
+      "gameId": "steam-41500",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "game-steam-837470",
+      "title": "Untitled Goose Game",
+      "category": "games",
+      "score": 3.5,
+      "gameId": "steam-837470",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "game-steam-8870",
+      "title": "BioShock Infinite",
+      "category": "games",
+      "score": 2.5,
+      "gameId": "steam-8870",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "game-steam-435150",
+      "title": "Divinity: Original Sin 2",
+      "category": "games",
+      "score": 4,
+      "gameId": "steam-435150",
+      "review": "Divinity: Original Sin 2 was the game that made me trust Larian with anything they release in the future. Their sense of humor is terrific, and the writing and world-building are top-notch.\n\nI loved the combat system. Even with the unusual armor mechanic that a lot of people disliked, the action-point system encouraged so much inventiveness. The strategy of choosing how to spend those points, combined with the way the environment could shape a battle, made combat a joy.\n\nThe game did get a little unbalanced at higher levels. I understand how hard that is to avoid, and it's really the only thing that knocks it down for me.",
+      "screenshots": []
+    },
+    {
+      "id": "game-steam-620",
+      "title": "Portal 2",
+      "category": "games",
+      "score": 3.5,
+      "gameId": "steam-620",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "game-steam-400",
+      "title": "Portal",
+      "category": "games",
+      "score": 4,
+      "gameId": "steam-400",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "game-steam-32380",
+      "title": "STAR WARS Jedi Knight: Dark Forces II",
+      "category": "games",
+      "score": 3,
+      "gameId": "steam-32380",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "game-steam-107100",
+      "title": "Bastion",
+      "category": "games",
+      "score": 2.5,
+      "gameId": "steam-107100",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "game-steam-6030",
+      "title": "STAR WARS Jedi Knight II: Jedi Outcast",
+      "category": "games",
+      "score": 3.5,
+      "gameId": "steam-6030",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "game-steam-2300",
+      "title": "DOOM II",
+      "category": "games",
+      "score": 2.5,
+      "gameId": "steam-2300",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "game-chrono-trigger",
+      "title": "Chrono Trigger",
+      "category": "games",
+      "score": 2.5,
+      "gameId": "chrono-trigger",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "game-donkey-kong-country",
+      "title": "Donkey Kong Country",
+      "category": "games",
+      "score": 2,
+      "gameId": "donkey-kong-country",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "game-zelda-link-past",
+      "title": "The Legend of Zelda: A Link to the Past",
+      "category": "games",
+      "score": 3,
+      "gameId": "zelda-link-past",
+      "review": "",
+      "screenshots": []
+    },
+    {
+      "id": "game-zelda-botw",
+      "title": "The Legend of Zelda: Breath of the Wild",
+      "category": "games",
+      "score": 4,
+      "gameId": "zelda-botw",
+      "review": "Breath of the Wild is an all-time banger. I had so much fun exploring and just wandering around. I loved the story elements, especially the cutscenes, which surprised me after playing the much earlier Zelda games.\n\nAs an adult, I found it way too easy. I rarely felt like I might die, even when facing a boss I'd never fought before. Still, that first playthrough was an amazing experience.\n\nAs an old-school Super Nintendo Zelda fan, coming back to this world with the freedom of an open-world game was incredible. Nintendo put an extraordinary level of production quality into it, and getting to explore at my own pace made the experience something special.",
+      "screenshots": []
+    },
+    {
+      "id": "game-ultima-online",
+      "title": "Ultima Online",
+      "category": "games",
+      "score": 4,
+      "gameId": "ultima-online",
+      "review": "I got Ultima Online for Christmas after reading about it in PC Gamer. I don't think I had it on launch day, but it must have been close. It was one of the first mainstream MMORPGs and my first experience playing online with more than a handful of people at once.\n\nI put hundreds of hours into it, joined a guild, and even maxed out a few skills. I never got particularly far in the game, though. I spent most of my time wandering the world, interacting with other players and NPCs, mining to build up my skills, and finding things to sell. I don't remember ever doing a raid or even a proper dungeon crawl.\n\nI was an active player for a while, and exploring that world was what I loved most about it.",
+      "screenshots": []
+    }
+  ],
+  "dismissed": [
+    "fallout-5"
+  ],
+  "rank": [
+    "steam-1245620",
+    "steam-632470",
+    "steam-719040",
+    "witcher-3-remastered",
+    "steam-1145360",
+    "steam-367520",
+    "steam-2623190",
+    "zelda-totk",
+    "steam-1091500",
+    "steam-1771300",
+    "steam-1845910"
+  ],
+  "imported": [],
+  "custom": []
+}

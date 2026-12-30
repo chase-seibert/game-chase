@@ -1,8 +1,8 @@
 # Monthly refresh checklist
 
-1. Ask for a current Game Chase backup if personal watchlist/favorites have changed; do not publish a backup containing private selections without approval.
+1. Ask for a current Game Chase backup if personal watchlist/ratings have changed; do not publish a backup containing private selections without approval.
 2. Optionally refresh Steam played games with `make steam-import`. Reconcile imported editions carefully, retaining IDs used by the browser; verify totals and unknowns.
-3. Research new and recent highly rated titles, emphasizing the last five years, RPGs, turn-based, open worlds, Soulslikes and occasional excellent games outside these genres. Don't assume a suggestion is watched. Write rationale in `pitch`.
+3. Review Chase’s ratings, written reviews and Steam time together. Give the reviews priority for play history when Steam time is incomplete or conflicts with a memory. Use `profile.discover` for the first-person thesis and the order of released recommendations. Favor freedom to explore, meaningful tactical choices, sustained difficulty and memorable writing. Explain each fit or tradeoff in `pitch`. The first eligible game leads Discover. Keep the watchlist order manual.
 4. Verify announced release windows against publishers; never invent an exact date. Update `releaseWindow`, `releaseSource`, `year`, and `release` as appropriate.
 5. Verify Metacritic score by platform and edition; record `score.value`, `platform`, `source`, and `asOf`. Steam often shows the Metascore directly. If primary Metacritic is inaccessible, link a reliable secondary source or leave unknown.
 6. Check store listings for the base game and editions with substantive story expansions. Record `edition.name`, `reason`, `url` and `asOf`. Distinguish cosmetic/soundtrack bundles from meaningful content. Don't recommend repurchasing already owned content without verifying.

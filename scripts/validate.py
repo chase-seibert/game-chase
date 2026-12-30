@@ -30,7 +30,10 @@ for game in data["games"]:
     if game.get("steamAppId"): assert id_ == f"steam-{game['steamAppId']}"
     if game["release"] == "upcoming": assert game.get("releaseWindow") and game.get("releaseSource")
     if game.get("hours") is not None: assert game["hours"] >= 0 and game["kind"] == "played"
-    for field in ["storeUrl", "releaseSource"]:
+    if "artwork" in game:
+        art = (site / game["artwork"]).resolve()
+        assert art.is_relative_to(site.resolve()) and art.is_file(), f"Missing artwork: {game['artwork']}"
+    for field in ["storeUrl", "releaseSource", "videoUrl"]:
         if field in game: url(game[field])
     if "score" in game:
         score = game["score"]
@@ -46,7 +49,14 @@ for game in data["games"]:
         assert 0 <= deal["price"] < deal["regular"]
         url(deal["url"]); observed = date(deal["asOf"])
         if deal.get("expires"): assert date(deal["expires"]) >= observed
-for key in ["defaultWatched", "defaultFavorites"]:
+if "discover" in data["profile"]:
+    discover = data["profile"]["discover"]
+    assert discover["heading"].strip() and discover["paragraphs"]
+    assert all(p.strip() for p in discover["paragraphs"])
+    eligible = {g["id"] for g in data["games"] if g["kind"] == "candidate" and g["release"] == "released"}
+    order = discover["order"]
+    assert len(order) == len(set(order)) and set(order) <= eligible, "Invalid Discover order"
+for key in ["defaultWatched", "defaultDismissed", "defaultUpcoming"]:
     choices=data["profile"].get(key,[])
     assert len(choices)==len(set(choices)) and set(choices)<=ids, f"Invalid default selections: {key}"
 for name in ["index.html", "styles.css", "state.js", "app.js"]:
