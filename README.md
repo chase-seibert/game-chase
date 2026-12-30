@@ -1,18 +1,17 @@
 # Game Chase
 
-A personal game-discovery dashboard for choosing one or two exceptional games a year. Built as a lightweight static site intended for GitHub Pages.
+A personal game-discovery dashboard for choosing one or two exceptional games a year. [Visit Game Chase](https://chase-seibert.github.io/game-chase/).
 
 ## Run
 
-Requires Python 3 and either Node.js or macOS JavaScriptCore for tests. No package install, database, or client API key. The local preview server saves edits and screenshots.
+Requires Python 3 and either Node.js or macOS JavaScriptCore for tests. The local preview server saves edits and screenshots.
 
 ```sh
 make setup
-make build
 make run
 ```
 
-Open http://localhost:8080. If a server is unavailable, open `dist/index.html` in a browser after building. Browser storage behavior for local files varies; use the HTTP or deployed site for persistent use.
+Open http://localhost:8080 to edit the watchlist, ratings, and reviews. Run `make build` and open `dist/index.html` to browse the read-only build locally.
 
 ## What's included
 
@@ -34,7 +33,7 @@ make steam-import STEAM_JSON=/path/to/steam-owned-games.json
 make build
 ```
 
-The CLI merges played titles by Steam app ID, retaining curated metadata. Exact Steam editions that were not verified in the pasted page have stable non-Steam identifiers; reconcile these carefully if a later API import identifies the same title. The website also supports local Steam JSON import under Data & settings. Never commit API credentials or raw account responses. Steam game details must be accessible to the API caller.
+The CLI merges played titles by Steam app ID, retaining curated metadata. Exact Steam editions that were not verified in the pasted page have stable non-Steam identifiers; reconcile these carefully if a later API import identifies the same title. The local preview supports Steam JSON import under Data & settings. Keep API credentials and raw account responses out of Git. Steam game details must be accessible to the API caller.
 
 ## Refresh monthly
 
@@ -42,9 +41,7 @@ Edit `site/data/catalog.json` with researched releases, review scores, editions 
 
 ## GitHub Pages
 
-The repository includes an Actions workflow for deployment on pushes to `main`, plus manual deployment. Once the project is committed to an authorized GitHub repository, enable **Settings → Pages → Build and deployment → GitHub Actions**. The workflow validates, builds, and publishes the `dist/` directory. Private repository and Pages availability/access depend on the GitHub plan and organization settings; confirm the intended audience before publishing because a Pages site can be public even with a private repository. Local edits are saved to the project snapshot and screenshot files; they are published only when committed and deployed. The catalog includes the initial played history and watchlist. Previously, but the catalog includes the initial played history and watchlist.
-
-Initial build is local only; GitHub CLI authentication/network access must be restored and the publication approved before creating or pushing the remote.
+GitHub Actions validates and deploys the read-only `dist/` build on pushes to `main`. The workflow also supports manual deployment. To publish local ratings, reviews, and screenshots, include the updated snapshot at `site/data/personal.json` and its screenshot files in the commit.
 
 ## Documentation
 

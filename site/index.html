@@ -11,7 +11,7 @@
 <script src="state.js" defer></script>
 <script src="app.js" defer></script>
 </head>
-<body>
+<body data-editable="true">
 <a class="skip" href="#main">Skip to content</a>
 <div class="shell">
 <aside class="sidebar">
@@ -25,17 +25,19 @@
   </nav>
   <div class="sidebar-bottom">
     <div class="goal"><span class="eyebrow">THE PLAY PLAN</span><strong>1–2 games / year</strong><span>Make every game count.</span></div>
-    <button class="text-button" data-action="settings">⚙ &nbsp; Data &amp; settings</button>
+    <button class="text-button" data-preview-only data-action="settings">⚙ &nbsp; Data &amp; settings</button>
   </div>
 </aside>
 <main id="main">
-  <header class="topbar"><span class="section-label" id="breadcrumb">Discover</span><span class="refresh"><i></i> Catalog updated <span id="updated">—</span></span><span class="mode-label" id="mode-label"></span><button class="mobile-settings icon-button" data-action="settings" aria-label="Data and settings">⚙</button></header>
+  <header class="topbar"><span class="section-label" id="breadcrumb">Discover</span><span class="refresh"><i></i> Catalog updated <span id="updated">—</span></span><span class="mode-label" id="mode-label"></span>
+    <button class="mobile-settings icon-button" data-preview-only data-action="settings" aria-label="Data and settings">⚙</button>
+  </header>
   <div id="content" aria-live="polite"><div class="empty">Loading game catalog…</div></div>
 </main>
 </div>
 <dialog id="dialog" aria-labelledby="dialog-title"><div class="dialog-head"><h2 id="dialog-title"></h2><button class="icon-button" data-action="close" aria-label="Close dialog">×</button></div><div id="dialog-content"></div></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
-<input type="file" id="backup-file" accept="application/json,.json" hidden>
-<input type="file" id="steam-file" accept="application/json,.json" hidden>
+<input type="file" id="backup-file" accept="application/json,.json" data-preview-only hidden>
+<input type="file" id="steam-file" accept="application/json,.json" data-preview-only hidden>
 </body>
 </html>

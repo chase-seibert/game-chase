@@ -2,7 +2,10 @@
   'use strict';
   const S=window.GameState, el=id=>document.getElementById(id), content=el('content'), dialog=el('dialog');
   const local=location.protocol==='file:'||['localhost','127.0.0.1','[::1]','::1'].includes(location.hostname);
-  const editable=local&&new URLSearchParams(location.search||'').get('view')!=='published';
+  const editable=local&&document.body.dataset.editable==='true'&&
+    (!location.search||new URLSearchParams(location.search).get('view')!=='published');
+  const browsingActions=['details','close'];
+  if(!editable)document.querySelectorAll('[data-preview-only]').forEach(control=>control.remove());
   const storageKey='game-chase.state.v1';
   let previewServer=false, snapshotTag=null, saveQueue=Promise.resolve();
   let pendingSaves=0, changeVersion=0, saveBlocked=false, refreshBusy=false;
@@ -44,7 +47,7 @@
   };
   const score=g=>g.score?'<a class="score" href="'+url(g.score.source)+'" target="_blank" rel="noopener noreferrer" aria-label="Metacritic '+esc(g.score.value)+' out of 100, '+esc(g.score.platform)+'"><b>'+esc(g.score.value)+'</b><span>MC</span></a>':'';
   const meta=g=>'<div class="meta">'+esc(g.release==='upcoming'?(g.releaseWindow||'TBA'):(g.year||'Release year unknown'))+(g.genres?.length?' · '+esc(g.genres.join(' / ')):'')+'</div>';
-  const button=(action,id,label,cls='btn',extra='')=>!editable&&!['details','settings','close'].includes(action)?'':'<button type="button" class="'+cls+'" data-action="'+action+'"'+(id?' data-id="'+esc(id)+'"':'')+' '+extra+'>'+label+'</button>';
+  const button=(action,id,label,cls='btn',extra='')=>!editable&&!browsingActions.includes(action)?'':'<button type="button" class="'+cls+'" data-action="'+action+'"'+(id?' data-id="'+esc(id)+'"':'')+' '+extra+'>'+label+'</button>';
   const watch=g=>{if(!editable)return '';const active=(g.release==='upcoming'?state.upcoming:state.watched).includes(g.id);return button('watch',g.id,active?(g.release==='upcoming'?'✓ Tracking':'✓ Watching'):g.release==='upcoming'?'+ Track release':'+ Watch',active?'btn watched':'btn primary','aria-pressed="'+active+'"');};
   const video=g=>link(g.videoUrl||'https://www.youtube.com/results?search_query='+encodeURIComponent(g.title+' gameplay trailer'),g.videoLabel|| (g.videoUrl?'YouTube trailer':'Find gameplay on YouTube'),'btn subtle');
   const artNote=g=>g.artworkNote?'<div class="art-note">'+esc(g.artworkNote)+'</div>':'';
@@ -161,7 +164,7 @@
     const hasFilter=hasDiscoverFilter();
     const results=filtered(candidates());
     if(!hasFilter&&results.length===1)return '';
-    return grid(hasFilter?results:results.slice(1),{showDismiss:true},'No matching candidates. Change filters or restore dismissed games.');
+    return grid(hasFilter?results:results.slice(1),{showDismiss:true},editable?'No matching candidates. Change filters or restore dismissed games.':'No matching candidates. Try different filters.');
   }
   function watchlist(){
     const items=S.ranked(games,state).filter(g=>g.release==='released');
@@ -182,7 +185,7 @@
         details(g)+button('watch',g.id,'Remove','btn subtle','aria-label="Remove '+esc(g.title)+' from watchlist"')+'</div></article>';
     });
     return heading('Your watchlist',editable?'Use the arrows to rank the games you want to play next.':'',actions)+
-      (rows.length?'<div class="list">'+rows.join('')+'</div>':empty('Build your shortlist','Add a game from Discover.'))+
+      (rows.length?'<div class="list">'+rows.join('')+'</div>':empty(editable?'Build your shortlist':'No games on the watchlist',editable?'Add a game from Discover.':''))+
       upcomingReleases();
   }
   function upcomingReleases(){
@@ -198,7 +201,7 @@
     const expired=games.filter(g=>g.release!=='upcoming'&&state.watched.includes(g.id)&&g.deal&&!S.activeDeal(g.deal,dateKey()));
     return heading('Deals & editions','Buy the right version, not just the cheapest one.')+
       '<div class="note">USD price snapshots from '+dateLabel(catalog.updatedAt)+'. Prices can change; verify each offer on its store page. Offers with no known end date are shown only on their observation date.</div>'+
-      section('Your watched deals','Current dated offers for your watchlist.')+(watched.length?grid(watched,{mode:'deal'}):empty('No active watched deals','Watch games to track their deals. Expired prices are never presented as current.'))+
+      section('Your watched deals','Current dated offers for your watchlist.')+(watched.length?grid(watched,{mode:'deal'}):empty('No active watched deals',editable?'Watch games to track their deals. Expired prices are never presented as current.':''))+
       (expired.length?'<div class="next-section">'+section('Needs a new price check','Past snapshots for watched games.')+'<div class="list">'+expired.map(g=>'<div class="note">'+esc(g.title)+' · '+esc(g.deal.edition)+' · Last seen '+money(g.deal.price,g.deal.currency)+' on '+dateLabel(g.deal.asOf)+' · '+link(g.deal.url,'Check store ↗')+'</div>').join('')+'</div></div>':'')+
       '<div class="next-section">'+section('Other offers','Deals on suggested games, not yet on your watchlist.')+grid(others,{mode:'deal'},'No unexpired offers in the catalog. Check again after the next refresh.')+'</div>';
   }
@@ -227,7 +230,7 @@
         '<div class="review-images">'+shots.map((path,i)=>'<a href="'+esc(path)+'" target="_blank" rel="noopener"><img src="'+esc(path)+'" alt="Screenshot '+(i+1)+' of '+esc(g.title)+'" loading="lazy"></a>').join('')+'</div></details>':'';
       return '<article class="library-entry"><div class="list-row library-row">'+art(g)+'<div><h3>'+esc(r.title)+'</h3>'+stars(r)+preview+'</div>'+
         '<div class="row-controls">'+hours+(editable?button('edit-review',r.id,review||shots.length?'Edit review':'Write review','btn subtle','data-game-id="'+esc(g.id)+'"'):'')+details(g)+'</div></div></article>';
-    }).join('')+'</div>':empty('No games yet','Add a game or import your Steam history.');
+    }).join('')+'</div>':empty('No games yet',editable?'Add a game or import your Steam history.':'');
   }
   function stars(r){
     const value=r.score||0;
@@ -308,12 +311,12 @@
       (g.kind==='played'?'<hr><p>'+esc(g.playedSource||'Played history')+' · '+(g.playtimeLabel?esc(g.playtimeLabel)+' on Steam':Number.isFinite(g.hours)?g.hours+' Steam hours':'Hours not recorded')+'</p>':'')+
       '<hr><div class="actions">'+(g.kind==='played'?(g.ratingId?'':watch(g)):watch(g))+(editable?button('rate',g.id,'Rate game','btn subtle'):'')+video(g)+link(g.storeUrl,'Game page ↗','btn subtle')+'</div>');
   }
-  function settings(){if(!editable){openDialog('Site information','<p>This published view is read only.</p><p>Catalog updated '+dateLabel(catalog.updatedAt)+'.</p>');return;}openDialog('Data & settings','<h3>Steam play history</h3><p>Import a Steam GetOwnedGames JSON response that includes app names and lifetime playtime. It stays on this device. A repository import can also update the shared catalog (see README).</p>'+button('import-steam',null,'Import Steam JSON','btn primary')+'<hr><h3>Your personal selections</h3><p>The make run preview saves changes to the shared site snapshot. Static previews save only in this browser at this exact address. Export a backup to move those changes.</p><div class="actions">'+button('export',null,'Export backup','btn')+button('import-backup',null,'Import backup','btn')+'</div><hr><h3>Catalog refresh</h3><p>Catalog data is maintained separately from your choices. Last refresh: '+dateLabel(catalog.updatedAt)+'. The next build includes your saved local selections. GitHub Pages displays them in read only mode.</p><hr><h3>Hardware notes</h3><p>'+esc((catalog.profile.hardwareNotes||[]).join(' · '))+'</p>');}
+  function settings(){openDialog('Data & settings','<h3>Steam play history</h3><p>Import a Steam GetOwnedGames JSON response that includes app names and lifetime playtime. A repository import can also update the shared catalog (see README).</p>'+button('import-steam',null,'Import Steam JSON','btn primary')+'<hr><h3>Your personal selections</h3><p>The make run preview saves changes to the shared site snapshot. Static previews save only in this browser at this exact address. Export a backup to move those changes.</p><div class="actions">'+button('export',null,'Export backup','btn')+button('import-backup',null,'Import backup','btn')+'</div><hr><h3>Catalog refresh</h3><p>Catalog data is maintained separately from your choices. Last refresh: '+dateLabel(catalog.updatedAt)+'. The next build includes your saved local selections. GitHub Pages displays them in read only mode.</p><hr><h3>Hardware notes</h3><p>'+esc((catalog.profile.hardwareNotes||[]).join(' · '))+'</p>');}
   function download(){const blob=new Blob([JSON.stringify(state,null,2)+'\n'],{type:'application/json'}), ref=URL.createObjectURL(blob), a=document.createElement('a');a.href=ref;a.download='game-chase-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(ref),1000);toast('Backup exported.');}
   document.addEventListener('click',e=>{
     const b=e.target.closest('[data-action]');if(!b||!catalog)return;
     const id=b.dataset.id,g=get(id),action=b.dataset.action;
-    if(!editable&&!['details','settings','close'].includes(action))return;
+    if(!editable&&!browsingActions.includes(action))return;
     const wasOpen=dialog.open;
     if(action==='watch'&&g){const upcoming=g.release==='upcoming', was=(upcoming?state.upcoming:state.watched).includes(id);commit(upcoming?S.toggleUpcoming(state,id):S.toggleWatch(state,id));toast(upcoming?(was?'Stopped tracking release.':'Release tracked.'):(was?'Removed from watchlist.':'Added to watchlist.'));if(wasOpen)showDetails(get(id));}
     else if(action==='dismiss'&&g){commit(S.dismiss(state,id));toast('Recommendation dismissed.');}
@@ -365,7 +368,7 @@
   });
   document.addEventListener('input',e=>{const name=e.target.dataset.filter;if(!name)return;filters[name]=e.target.value;const result=el('results');if(page==='discover')el('featured-pick').hidden=hasDiscoverFilter();if(result)result.innerHTML=page==='library'?libraryResults():discoverResults();});
   document.addEventListener('error',e=>{const img=e.target;if(img instanceof HTMLImageElement && img.dataset.localArt){img.hidden=true;return;}if(img instanceof HTMLImageElement && img.dataset.fallbackApp){if(img.src.endsWith('/library_hero.jpg'))img.src='https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/'+img.dataset.fallbackApp+'/header.jpg';else img.hidden=true;}},true);
-  for(const [input,kind] of [['backup-file','backup'],['steam-file','steam']])el(input).addEventListener('change',async e=>{
+  if(editable)for(const [input,kind] of [['backup-file','backup'],['steam-file','steam']])el(input).addEventListener('change',async e=>{
     try{const file=e.target.files[0];if(!file)return;const raw=JSON.parse(await file.text());
       if(kind==='backup'){
         if(raw?.version!==1||!Array.isArray(raw.watched)||!Array.isArray(raw.rank)||!Array.isArray(raw.dismissed)||!Array.isArray(raw.imported))throw Error('This is not a Game Chase v1 backup.');
@@ -384,17 +387,17 @@
       const profile=catalog.profile, defaults={watched:profile.defaultWatched||[],upcoming:profile.defaultUpcoming||[],
         dismissed:profile.defaultDismissed||[],ratings:profile.defaultRatings||[]};
       let raw=window.GAME_CHASE_PERSONAL||null, browserSaved=false, serverSaved=false;
-      if(local){
+      if(editable){
         if(location.protocol==='http:'||location.protocol==='https:'){
           try{
             const response=await fetch('/api/personal',{headers:{'X-Game-Chase-Preview':'1'},cache:'no-store'});
             if(response.ok&&response.headers.get('content-type')?.includes('application/json')){
-              const snapshot=await response.json();snapshotTag=response.headers.get('ETag');previewServer=editable&&Boolean(snapshotTag);
+              const snapshot=await response.json();snapshotTag=response.headers.get('ETag');previewServer=Boolean(snapshotTag);
               if(snapshot){raw=snapshot;serverSaved=true;}
             }
           }catch{}
         }
-        if(editable&&!serverSaved){
+        if(!serverSaved){
           try{const saved=localStorage.getItem(storageKey);if(saved){raw=JSON.parse(saved);browserSaved=true;}}catch{toast('Saved selections could not be read.');}
         }
       }

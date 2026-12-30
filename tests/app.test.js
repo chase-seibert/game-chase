@@ -4,7 +4,7 @@
   const nodes={}, events={}, winEvents={}, cache={};
   function element(id) {return nodes[id] ||= {innerHTML:'',textContent:'',open:false,addEventListener(){},querySelectorAll(){return []},showModal(){this.open=true;},close(){this.open=false;}};}
   root.window=root;
-  root.document={getElementById:element,querySelectorAll(){return []},addEventListener(name,fn){events[name]=fn}};
+  root.document={body:{dataset:{editable:'true'}},getElementById:element,querySelectorAll(){return []},addEventListener(name,fn){events[name]=fn}};
   root.location={hash:'#discover',hostname:'localhost'};
   root.localStorage={getItem:k=>cache[k]??null,setItem:(k,v)=>cache[k]=v};
   root.addEventListener=(name,fn)=>winEvents[name]=fn;

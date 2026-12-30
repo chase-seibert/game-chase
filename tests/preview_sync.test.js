@@ -3,7 +3,7 @@ require('../site/state.js');
 const nodes={}, events={}, windowEvents={}, storage={};
 function element(id){return nodes[id] ||= {innerHTML:'',textContent:'',open:false,querySelectorAll(){return [];},addEventListener(){}};}
 global.window=global;
-global.document={visibilityState:'visible',getElementById:element,querySelectorAll:()=>[],addEventListener:(name,fn)=>events[name]=fn};
+global.document={body:{dataset:{editable:'true'}},visibilityState:'visible',getElementById:element,querySelectorAll:()=>[],addEventListener:(name,fn)=>events[name]=fn};
 global.location={protocol:'http:',hostname:'localhost',hash:'#library',search:''};
 global.localStorage={getItem:k=>storage[k]??null,setItem:(k,v)=>storage[k]=v};
 global.addEventListener=(name,fn)=>windowEvents[name]=fn;
