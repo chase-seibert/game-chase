@@ -1,0 +1,1465 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-30",
+  "profile": {
+    "annualGoal": 2,
+    "steamImportedAt": "2026-12-30",
+    "steamSource": "User-provided Steam games page; 45 games with positive playtime.",
+    "defaultWatched": [
+      "steam-1086940",
+      "steam-1245620",
+      "zelda-botw",
+      "steam-632470",
+      "steam-1174180",
+      "steam-719040",
+      "witcher-3-remastered",
+      "steam-1145360",
+      "steam-1030300",
+      "steam-377160",
+      "steam-2623190",
+      "bioshock-remake",
+      "steam-489830",
+      "zelda-totk",
+      "steam-1091500",
+      "steam-1771300",
+      "elder-scrolls-6",
+      "fallout-5",
+      "steam-1845910",
+      "divinity",
+      "super-mario-world",
+      "zelda-link-past",
+      "rock-roll-racing",
+      "ff-vi",
+      "nba-jam",
+      "chrono-trigger",
+      "super-metroid",
+      "donkey-kong-country",
+      "secret-of-mana"
+    ],
+    "defaultFavorites": [],
+    "hardwareNotes": [
+      "New TV",
+      "Sound system"
+    ]
+  },
+  "games": [
+    {
+      "id": "steam-1903340",
+      "title": "Clair Obscur: Expedition 33",
+      "year": 2025,
+      "genres": [
+        "RPG",
+        "Turn-based"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "steamAppId": 1903340,
+      "storeUrl": "https://store.steampowered.com/app/1903340/",
+      "score": {
+        "value": 91,
+        "platform": "PC",
+        "source": "https://store.steampowered.com/app/1903340/",
+        "asOf": "2026-12-30"
+      },
+      "pitch": "Tactical party combat, a tightly told story and a distinctive fantasy world. A strong fit after Baldur’s Gate 3.",
+      "edition": {
+        "name": "Standard edition",
+        "reason": "Start with the full base game; compare the deluxe extras before paying more.",
+        "url": "https://store.steampowered.com/app/1903340/",
+        "asOf": "2026-12-30"
+      },
+      "deal": {
+        "edition": "Standard edition",
+        "price": 34.99,
+        "regular": 49.99,
+        "currency": "USD",
+        "store": "Steam",
+        "url": "https://store.steampowered.com/app/1903340/",
+        "asOf": "2026-12-30",
+        "expires": "2027-01-04"
+      },
+      "featured": true
+    },
+    {
+      "id": "steam-1245620",
+      "title": "Elden Ring",
+      "year": 2022,
+      "genres": [
+        "Action RPG",
+        "Open world"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "steamAppId": 1245620,
+      "storeUrl": "https://store.steampowered.com/app/1245620/",
+      "score": {
+        "value": 94,
+        "platform": "PC",
+        "source": "https://store.steampowered.com/app/1245620/",
+        "asOf": "2026-12-30"
+      },
+      "pitch": "An expansive, rewarding world for exploration-first players who enjoy a demanding combat system.",
+      "edition": {
+        "name": "Shadow of the Erdtree Edition",
+        "reason": "Includes the base game and major story expansion. Skip the cosmetic and digital extras unless you want them.",
+        "url": "https://store.steampowered.com/app/1245620/",
+        "asOf": "2026-12-30"
+      },
+      "deal": {
+        "edition": "Standard edition",
+        "price": 38.99,
+        "regular": 59.99,
+        "currency": "USD",
+        "store": "Steam",
+        "url": "https://store.steampowered.com/app/1245620/",
+        "asOf": "2026-12-30",
+        "expires": "2027-01-04"
+      },
+      "watchCategory": "To try"
+    },
+    {
+      "id": "steam-1771300",
+      "title": "Kingdom Come: Deliverance II",
+      "year": 2025,
+      "genres": [
+        "RPG",
+        "Open world"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "steamAppId": 1771300,
+      "storeUrl": "https://store.steampowered.com/app/1771300/",
+      "score": {
+        "value": 89,
+        "platform": "PC",
+        "source": "https://news.instant-gaming.com/en/articles/16985-hades-2-is-the-highest-rated-pc-game-of-2025-according-to-metacritic",
+        "asOf": "2026-12-30"
+      },
+      "pitch": "Immersive medieval role-playing, consequential choices and a grounded open world reminiscent of the freedom in Skyrim and Fallout.",
+      "edition": {
+        "name": "Compare the complete edition",
+        "reason": "Look for the base game plus all story expansions rather than cosmetic extras; verify the current contents before buying.",
+        "url": "https://store.steampowered.com/app/1771300/",
+        "asOf": "2026-12-30"
+      },
+      "watchCategory": "Research"
+    },
+    {
+      "id": "steam-2679460",
+      "title": "Metaphor: ReFantazio",
+      "year": 2024,
+      "genres": [
+        "RPG",
+        "Turn-based"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "steamAppId": 2679460,
+      "storeUrl": "https://store.steampowered.com/app/2679460/",
+      "score": {
+        "value": 92,
+        "platform": "PC",
+        "source": "https://en.wikipedia.org/wiki/Metaphor:_ReFantazio",
+        "asOf": "2026-12-30"
+      },
+      "pitch": "Deep party-building and turn-based strategy, with political intrigue and strong character writing.",
+      "edition": {
+        "name": "Standard edition",
+        "reason": "The pricier editions mainly add costumes, music or a guidebook; the standard edition is the gameplay-first choice.",
+        "url": "https://store.steampowered.com/app/2679460/",
+        "asOf": "2026-12-30"
+      },
+      "deal": {
+        "edition": "Standard edition",
+        "price": 31.99,
+        "regular": 39.99,
+        "currency": "USD",
+        "store": "Steam",
+        "url": "https://store.steampowered.com/app/2679460/",
+        "asOf": "2026-12-30",
+        "expires": "2027-01-04"
+      }
+    },
+    {
+      "id": "steam-1091500",
+      "title": "Cyberpunk 2077",
+      "year": 2020,
+      "genres": [
+        "Action RPG",
+        "Open world"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "steamAppId": 1091500,
+      "storeUrl": "https://store.steampowered.com/app/1091500/",
+      "score": {
+        "value": 89,
+        "platform": "PC · Phantom Liberty",
+        "source": "https://en.wikipedia.org/wiki/Cyberpunk_2077:_Phantom_Liberty",
+        "asOf": "2026-12-30"
+      },
+      "pitch": "A stretch beyond the five-year window: the 2023 expansion and major gameplay overhaul make this worth revisiting.",
+      "edition": {
+        "name": "Ultimate Edition",
+        "reason": "Includes the base game and Phantom Liberty story expansion.",
+        "url": "https://store.steampowered.com/bundle/32470/",
+        "asOf": "2026-12-30"
+      },
+      "deal": {
+        "edition": "Ultimate Edition",
+        "price": 33.1,
+        "regular": 89.98,
+        "currency": "USD",
+        "store": "Steam",
+        "url": "https://store.steampowered.com/bundle/32470/",
+        "asOf": "2026-12-30",
+        "expires": null
+      },
+      "watchCategory": "Research"
+    },
+    {
+      "id": "steam-2677660",
+      "title": "Indiana Jones and the Great Circle",
+      "year": 2024,
+      "genres": [
+        "Adventure",
+        "Action"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "steamAppId": 2677660,
+      "storeUrl": "https://store.steampowered.com/app/2677660/",
+      "score": {
+        "value": 87,
+        "platform": "PC",
+        "source": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Great_Circle",
+        "asOf": "2026-12-30"
+      },
+      "pitch": "A change of pace: exploration, creative stealth, cinematic storytelling and puzzles rather than another giant RPG.",
+      "edition": {
+        "name": "Premium Edition",
+        "reason": "Adds The Order of Giants story DLC as well as the digital artbook and outfit.",
+        "url": "https://store.steampowered.com/app/2677660/",
+        "asOf": "2026-12-30"
+      },
+      "deal": {
+        "edition": "Premium Edition",
+        "price": 49.99,
+        "regular": 99.99,
+        "currency": "USD",
+        "store": "Steam",
+        "url": "https://store.steampowered.com/app/2677660/",
+        "asOf": "2026-12-30",
+        "expires": "2027-01-04"
+      }
+    },
+    {
+      "id": "witcher-4",
+      "title": "The Witcher IV",
+      "year": 2028,
+      "genres": [
+        "RPG",
+        "Open world"
+      ],
+      "kind": "candidate",
+      "release": "upcoming",
+      "pitch": "A potential long-term pick for a story-rich open-world RPG.",
+      "releaseWindow": "2028 target",
+      "releaseSource": "https://www.cdprojekt.com/en/media/news/cd-projekt-red-wraps-up-the-first-half-of-2026/",
+      "storeUrl": "https://www.thewitcher.com/",
+      "edition": {
+        "name": "Wait for edition details",
+        "reason": "No need to preorder; compare story expansion plans after editions are confirmed.",
+        "url": "https://www.thewitcher.com/",
+        "asOf": "2026-12-30"
+      }
+    },
+    {
+      "id": "witcher-3-songs",
+      "title": "The Witcher 3: Songs of the Past",
+      "year": 2027,
+      "genres": [
+        "RPG",
+        "Expansion"
+      ],
+      "kind": "candidate",
+      "release": "upcoming",
+      "pitch": "An upcoming expansion for The Witcher 3; consider only if you want to return to that world.",
+      "releaseWindow": "2027 target",
+      "releaseSource": "https://www.cdprojekt.com/en/media/news/cd-projekt-red-wraps-up-the-first-half-of-2026/",
+      "storeUrl": "https://www.thewitcher.com/"
+    },
+    {
+      "id": "steam-72850",
+      "title": "The Elder Scrolls V: Skyrim",
+      "year": 2011,
+      "genres": [
+        "RPG",
+        "Open world"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 177.6,
+      "playtimeLabel": "177.6 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 72850,
+      "storeUrl": "https://store.steampowered.com/app/72850/"
+    },
+    {
+      "id": "steam-377160",
+      "title": "Fallout 4",
+      "year": 2015,
+      "genres": [
+        "RPG",
+        "Open world"
+      ],
+      "kind": "played",
+      "release": "released",
+      "steamAppId": 377160,
+      "storeUrl": "https://store.steampowered.com/app/377160/",
+      "hours": 160.6,
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "playtimeLabel": "160.6 h",
+      "edition": {
+        "name": "Anniversary Edition",
+        "reason": "User wants all expansions plus popular graphics mods. Compare the anniversary upgrade with existing ownership before buying.",
+        "url": "https://store.steampowered.com/app/377160/",
+        "asOf": "2026-12-30"
+      },
+      "watchCategory": "Remakes / replay",
+      "note": "Replay with all expansions and popular graphics mods."
+    },
+    {
+      "id": "steam-1086940",
+      "title": "Baldur's Gate 3",
+      "year": 2023,
+      "genres": [
+        "RPG",
+        "Turn-based"
+      ],
+      "kind": "played",
+      "release": "released",
+      "steamAppId": 1086940,
+      "storeUrl": "https://store.steampowered.com/app/1086940/",
+      "hours": 98.5,
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "playtimeLabel": "98.5 h",
+      "watchCategory": "To try",
+      "score": {
+        "value": 96,
+        "platform": "PC",
+        "source": "https://store.steampowered.com/app/1086940/",
+        "asOf": "2026-12-30"
+      }
+    },
+    {
+      "id": "steam-211420",
+      "title": "DARK SOULS: Prepare To Die Edition",
+      "year": 2012,
+      "genres": [
+        "Action RPG"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 81.5,
+      "playtimeLabel": "81.5 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 211420,
+      "storeUrl": "https://store.steampowered.com/app/211420/"
+    },
+    {
+      "id": "steam-1174180",
+      "title": "Red Dead Redemption 2",
+      "year": 2018,
+      "genres": [
+        "Action",
+        "Open world"
+      ],
+      "kind": "played",
+      "release": "released",
+      "steamAppId": 1174180,
+      "storeUrl": "https://store.steampowered.com/app/1174180/",
+      "hours": 80,
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "playtimeLabel": "80 h",
+      "watchCategory": "To try",
+      "score": {
+        "value": 93,
+        "platform": "PC",
+        "source": "https://store.steampowered.com/app/1174180/",
+        "asOf": "2026-12-30"
+      }
+    },
+    {
+      "id": "steam-47810",
+      "title": "Dragon Age: Origins - Ultimate Edition",
+      "year": 2009,
+      "genres": [
+        "RPG",
+        "Party-based"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 75.2,
+      "playtimeLabel": "75.2 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 47810,
+      "storeUrl": "https://store.steampowered.com/app/47810/"
+    },
+    {
+      "id": "steam-236430",
+      "title": "DARK SOULS II",
+      "year": 2014,
+      "genres": [
+        "Action RPG"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 69.9,
+      "playtimeLabel": "69.9 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 236430,
+      "storeUrl": "https://store.steampowered.com/app/236430/"
+    },
+    {
+      "id": "steam-8930",
+      "title": "Sid Meier's Civilization V",
+      "year": 2010,
+      "genres": [
+        "Strategy",
+        "Turn-based"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 59.8,
+      "playtimeLabel": "59.8 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 8930,
+      "storeUrl": "https://store.steampowered.com/app/8930/"
+    },
+    {
+      "id": "steam-238010",
+      "title": "Deus Ex: Human Revolution - Director's Cut",
+      "year": 2013,
+      "genres": [
+        "Action RPG",
+        "Stealth"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 47.1,
+      "playtimeLabel": "47.1 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 238010,
+      "storeUrl": "https://store.steampowered.com/app/238010/"
+    },
+    {
+      "id": "steam-291650",
+      "title": "Pillars of Eternity",
+      "year": 2015,
+      "genres": [
+        "RPG",
+        "Party-based"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 35.7,
+      "playtimeLabel": "35.7 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 291650,
+      "storeUrl": "https://store.steampowered.com/app/291650/"
+    },
+    {
+      "id": "steam-6910",
+      "title": "Deus Ex: Game of the Year Edition",
+      "year": 2000,
+      "genres": [
+        "Action RPG",
+        "Stealth"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 24.4,
+      "playtimeLabel": "24.4 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 6910,
+      "storeUrl": "https://store.steampowered.com/app/6910/"
+    },
+    {
+      "id": "ff-vi",
+      "title": "FINAL FANTASY VI",
+      "year": null,
+      "genres": [
+        "RPG",
+        "Turn-based"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 24.1,
+      "playtimeLabel": "24.1 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "watchCategory": "Oldies",
+      "note": "Find the US version."
+    },
+    {
+      "id": "steam-41500",
+      "title": "Torchlight",
+      "year": 2009,
+      "genres": [
+        "Action RPG"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 23.6,
+      "playtimeLabel": "23.6 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 41500,
+      "storeUrl": "https://store.steampowered.com/app/41500/"
+    },
+    {
+      "id": "steam-22320",
+      "title": "The Elder Scrolls III: Morrowind",
+      "year": 2002,
+      "genres": [
+        "RPG",
+        "Open world"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 20,
+      "playtimeLabel": "20 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 22320,
+      "storeUrl": "https://store.steampowered.com/app/22320/"
+    },
+    {
+      "id": "steam-837470",
+      "title": "Untitled Goose Game",
+      "year": 2019,
+      "genres": [
+        "Puzzle",
+        "Adventure"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 16.8,
+      "playtimeLabel": "16.8 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 837470,
+      "storeUrl": "https://store.steampowered.com/app/837470/"
+    },
+    {
+      "id": "steam-7670",
+      "title": "BioShock (2007)",
+      "year": 2007,
+      "genres": [
+        "Action",
+        "Shooter"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 16.3,
+      "playtimeLabel": "16.3 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 7670,
+      "storeUrl": "https://store.steampowered.com/app/7670/"
+    },
+    {
+      "id": "steam-8870",
+      "title": "BioShock Infinite",
+      "year": 2013,
+      "genres": [
+        "Action",
+        "Shooter"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 14.9,
+      "playtimeLabel": "14.9 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 8870,
+      "storeUrl": "https://store.steampowered.com/app/8870/"
+    },
+    {
+      "id": "steam-435150",
+      "title": "Divinity: Original Sin 2",
+      "year": 2017,
+      "genres": [
+        "RPG",
+        "Turn-based"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 12.7,
+      "playtimeLabel": "12.7 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 435150,
+      "storeUrl": "https://store.steampowered.com/app/435150/"
+    },
+    {
+      "id": "steam-620",
+      "title": "Portal 2",
+      "year": 2011,
+      "genres": [
+        "Puzzle"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 8.1,
+      "playtimeLabel": "8.1 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 620,
+      "storeUrl": "https://store.steampowered.com/app/620/"
+    },
+    {
+      "id": "steam-413150",
+      "title": "Stardew Valley",
+      "year": 2016,
+      "genres": [
+        "Simulation"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 7.3,
+      "playtimeLabel": "7.3 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 413150,
+      "storeUrl": "https://store.steampowered.com/app/413150/"
+    },
+    {
+      "id": "steam-4560",
+      "title": "Company of Heroes - Legacy Edition",
+      "year": 2006,
+      "genres": [
+        "Strategy"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 6.4,
+      "playtimeLabel": "6.4 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 4560,
+      "storeUrl": "https://store.steampowered.com/app/4560/"
+    },
+    {
+      "id": "steam-32340",
+      "title": "Loom",
+      "year": 1990,
+      "genres": [
+        "Adventure"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 5.8,
+      "playtimeLabel": "5.8 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 32340,
+      "storeUrl": "https://store.steampowered.com/app/32340/"
+    },
+    {
+      "id": "steam-632470",
+      "title": "Disco Elysium",
+      "year": 2019,
+      "genres": [
+        "RPG"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 5.2,
+      "playtimeLabel": "5.2 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 632470,
+      "storeUrl": "https://store.steampowered.com/app/632470/",
+      "watchCategory": "To try",
+      "score": {
+        "value": 97,
+        "platform": "PC · The Final Cut",
+        "source": "https://en.wikipedia.org/wiki/Disco_Elysium",
+        "asOf": "2026-12-30"
+      }
+    },
+    {
+      "id": "steam-914710",
+      "title": "Cat Quest II",
+      "year": 2019,
+      "genres": [
+        "Action RPG"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 3.6,
+      "playtimeLabel": "3.6 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 914710,
+      "storeUrl": "https://store.steampowered.com/app/914710/"
+    },
+    {
+      "id": "steam-400",
+      "title": "Portal",
+      "year": 2007,
+      "genres": [
+        "Puzzle"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 3.4,
+      "playtimeLabel": "3.4 h",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 400,
+      "storeUrl": "https://store.steampowered.com/app/400/"
+    },
+    {
+      "id": "steam-240",
+      "title": "Counter-Strike: Source",
+      "year": 2004,
+      "genres": [
+        "Shooter"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 1.9833333333333334,
+      "playtimeLabel": "119 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 240,
+      "storeUrl": "https://store.steampowered.com/app/240/"
+    },
+    {
+      "id": "witcher-3-remastered",
+      "title": "The Witcher 3: Wild Hunt — Remastered",
+      "year": 2026,
+      "genres": [
+        "RPG",
+        "Open world"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 1.6,
+      "playtimeLabel": "96 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "watchCategory": "To try"
+    },
+    {
+      "id": "steam-220",
+      "title": "Half-Life 2",
+      "year": 2004,
+      "genres": [
+        "Shooter"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 0.7833333333333333,
+      "playtimeLabel": "47 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 220,
+      "storeUrl": "https://store.steampowered.com/app/220/"
+    },
+    {
+      "id": "everquest-free",
+      "title": "EverQuest Free-to-Play",
+      "year": null,
+      "genres": [
+        "MMORPG"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 0.6,
+      "playtimeLabel": "36 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30"
+    },
+    {
+      "id": "steam-3830",
+      "title": "Psychonauts",
+      "year": 2005,
+      "genres": [
+        "Adventure"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 0.4166666666666667,
+      "playtimeLabel": "25 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 3830,
+      "storeUrl": "https://store.steampowered.com/app/3830/"
+    },
+    {
+      "id": "steam-32380",
+      "title": "STAR WARS Jedi Knight: Dark Forces II",
+      "year": 1997,
+      "genres": [
+        "Action",
+        "Shooter"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 0.3333333333333333,
+      "playtimeLabel": "20 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 32380,
+      "storeUrl": "https://store.steampowered.com/app/32380/"
+    },
+    {
+      "id": "steam-40800",
+      "title": "Super Meat Boy",
+      "year": 2010,
+      "genres": [
+        "Platformer"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 0.3333333333333333,
+      "playtimeLabel": "20 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 40800,
+      "storeUrl": "https://store.steampowered.com/app/40800/"
+    },
+    {
+      "id": "steam-280",
+      "title": "Half-Life: Source",
+      "year": 2004,
+      "genres": [
+        "Shooter"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 0.21666666666666667,
+      "playtimeLabel": "13 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 280,
+      "storeUrl": "https://store.steampowered.com/app/280/"
+    },
+    {
+      "id": "steam-107100",
+      "title": "Bastion",
+      "year": 2011,
+      "genres": [
+        "Action RPG"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 0.11666666666666667,
+      "playtimeLabel": "7 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 107100,
+      "storeUrl": "https://store.steampowered.com/app/107100/"
+    },
+    {
+      "id": "steam-48000",
+      "title": "LIMBO",
+      "year": 2010,
+      "genres": [
+        "Platformer",
+        "Puzzle"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 0.11666666666666667,
+      "playtimeLabel": "7 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 48000,
+      "storeUrl": "https://store.steampowered.com/app/48000/"
+    },
+    {
+      "id": "steam-6030",
+      "title": "STAR WARS Jedi Knight II: Jedi Outcast",
+      "year": 2002,
+      "genres": [
+        "Action"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 0.11666666666666667,
+      "playtimeLabel": "7 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 6030,
+      "storeUrl": "https://store.steampowered.com/app/6030/"
+    },
+    {
+      "id": "steam-7650",
+      "title": "X-COM: Terror from the Deep",
+      "year": 1995,
+      "genres": [
+        "Strategy",
+        "Turn-based"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 0.1,
+      "playtimeLabel": "6 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 7650,
+      "storeUrl": "https://store.steampowered.com/app/7650/"
+    },
+    {
+      "id": "steam-10",
+      "title": "Counter-Strike",
+      "year": 2000,
+      "genres": [
+        "Shooter"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 0.08333333333333333,
+      "playtimeLabel": "5 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 10,
+      "storeUrl": "https://store.steampowered.com/app/10/"
+    },
+    {
+      "id": "steam-2300",
+      "title": "DOOM II",
+      "year": 1994,
+      "genres": [
+        "Shooter"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 0.06666666666666667,
+      "playtimeLabel": "4 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 2300,
+      "storeUrl": "https://store.steampowered.com/app/2300/"
+    },
+    {
+      "id": "steam-57300",
+      "title": "Amnesia: The Dark Descent",
+      "year": 2010,
+      "genres": [
+        "Horror"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 0.05,
+      "playtimeLabel": "3 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 57300,
+      "storeUrl": "https://store.steampowered.com/app/57300/"
+    },
+    {
+      "id": "steam-209830",
+      "title": "Lone Survivor: The Director's Cut",
+      "year": 2012,
+      "genres": [
+        "Horror"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 0.05,
+      "playtimeLabel": "3 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 209830,
+      "storeUrl": "https://store.steampowered.com/app/209830/"
+    },
+    {
+      "id": "steam-32400",
+      "title": "STAR WARS: Dark Forces",
+      "year": 1995,
+      "genres": [
+        "Shooter"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 0.03333333333333333,
+      "playtimeLabel": "2 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 32400,
+      "storeUrl": "https://store.steampowered.com/app/32400/"
+    },
+    {
+      "id": "steam-204060",
+      "title": "Superbrothers: Sword & Sworcery EP",
+      "year": 2012,
+      "genres": [
+        "Adventure"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 0.03333333333333333,
+      "playtimeLabel": "2 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 204060,
+      "storeUrl": "https://store.steampowered.com/app/204060/"
+    },
+    {
+      "id": "steam-599390",
+      "title": "Battle for Wesnoth",
+      "year": 2018,
+      "genres": [
+        "Strategy",
+        "Turn-based"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 0.016666666666666666,
+      "playtimeLabel": "1 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 599390,
+      "storeUrl": "https://store.steampowered.com/app/599390/"
+    },
+    {
+      "id": "steam-70",
+      "title": "Half-Life",
+      "year": 1998,
+      "genres": [
+        "Shooter"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": 0.016666666666666666,
+      "playtimeLabel": "1 min",
+      "platform": "Steam",
+      "playedSource": "User-provided Steam games page, 2026-12-30",
+      "steamAppId": 70,
+      "storeUrl": "https://store.steampowered.com/app/70/"
+    },
+    {
+      "id": "zelda-botw",
+      "title": "The Legend of Zelda: Breath of the Wild",
+      "year": 2017,
+      "genres": [
+        "Adventure",
+        "Open world"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": null,
+      "platform": "Switch",
+      "playedSource": "Previously discussed play; hours and favorites not confirmed.",
+      "watchCategory": "To try"
+    },
+    {
+      "id": "zelda-totk",
+      "title": "The Legend of Zelda: Tears of the Kingdom",
+      "year": 2023,
+      "genres": [
+        "Adventure",
+        "Open world"
+      ],
+      "kind": "played",
+      "release": "released",
+      "hours": null,
+      "platform": "Switch",
+      "playedSource": "Previously discussed play; hours and favorites not confirmed.",
+      "watchCategory": "Research"
+    },
+    {
+      "id": "steam-719040",
+      "title": "Wasteland 3",
+      "year": 2020,
+      "genres": [
+        "RPG",
+        "Turn-based"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "steamAppId": 719040,
+      "storeUrl": "https://store.steampowered.com/app/719040/",
+      "edition": {
+        "name": "Colorado Collection",
+        "reason": "Includes the base game and The Battle of Steeltown and Cult of the Holy Detonation story expansions.",
+        "url": "https://store.steampowered.com/bundle/22955/",
+        "asOf": "2026-12-30"
+      },
+      "deal": {
+        "edition": "Colorado Collection",
+        "price": 18.77,
+        "regular": 61.96,
+        "url": "https://store.steampowered.com/bundle/22955/",
+        "asOf": "2026-12-30",
+        "expires": null,
+        "currency": "USD",
+        "store": "Steam"
+      },
+      "watchCategory": "To try",
+      "score": {
+        "value": 85,
+        "platform": "PC",
+        "source": "https://gamefaqs.gamespot.com/pc/197395-wasteland-3/reviews",
+        "asOf": "2026-12-30"
+      }
+    },
+    {
+      "id": "steam-1145360",
+      "title": "Hades",
+      "year": 2020,
+      "genres": [
+        "Action",
+        "Roguelike"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "steamAppId": 1145360,
+      "storeUrl": "https://store.steampowered.com/app/1145360/",
+      "watchCategory": "To try",
+      "score": {
+        "value": 93,
+        "platform": "PC",
+        "source": "https://en.wikipedia.org/wiki/Hades_(video_game)",
+        "asOf": "2026-12-30"
+      }
+    },
+    {
+      "id": "steam-1030300",
+      "title": "Hollow Knight: Silksong",
+      "year": 2025,
+      "genres": [
+        "Action",
+        "Metroidvania"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "steamAppId": 1030300,
+      "storeUrl": "https://store.steampowered.com/app/1030300/",
+      "watchCategory": "To try",
+      "score": {
+        "value": 90,
+        "platform": "PC",
+        "source": "https://news.instant-gaming.com/en/articles/16985-hades-2-is-the-highest-rated-pc-game-of-2025-according-to-metacritic",
+        "asOf": "2026-12-30"
+      }
+    },
+    {
+      "id": "steam-2623190",
+      "title": "The Elder Scrolls IV: Oblivion Remastered",
+      "year": 2025,
+      "genres": [
+        "RPG",
+        "Open world"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "steamAppId": 2623190,
+      "storeUrl": "https://store.steampowered.com/app/2623190/",
+      "watchCategory": "Remakes / replay",
+      "score": {
+        "value": 80,
+        "platform": "PC",
+        "source": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_IV:_Oblivion_Remastered",
+        "asOf": "2026-12-30"
+      }
+    },
+    {
+      "id": "steam-489830",
+      "title": "The Elder Scrolls V: Skyrim Special Edition",
+      "year": 2016,
+      "genres": [
+        "RPG",
+        "Open world"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "steamAppId": 489830,
+      "storeUrl": "https://store.steampowered.com/app/489830/",
+      "edition": {
+        "name": "Special Edition + selected graphics mods",
+        "reason": "User wants a replay with popular visual mods. Verify Anniversary Upgrade contents, mod compatibility and existing DLC before buying.",
+        "url": "https://store.steampowered.com/app/489830/",
+        "asOf": "2026-12-30"
+      },
+      "watchCategory": "Remakes / replay",
+      "note": "Replay with popular graphics mods."
+    },
+    {
+      "id": "bioshock-remake",
+      "title": "BioShock remake",
+      "year": 2028,
+      "genres": [
+        "Action",
+        "Shooter"
+      ],
+      "kind": "candidate",
+      "release": "upcoming",
+      "releaseWindow": "Early 2028",
+      "releaseSource": "https://newsroom.2k.com/news/a-new-era-of-bioshock-begins-now",
+      "storeUrl": "https://newsroom.2k.com/news/a-new-era-of-bioshock-begins-now",
+      "watchCategory": "Remakes / replay"
+    },
+    {
+      "id": "elder-scrolls-6",
+      "title": "The Elder Scrolls VI",
+      "year": null,
+      "genres": [
+        "RPG",
+        "Open world"
+      ],
+      "kind": "candidate",
+      "release": "upcoming",
+      "releaseWindow": "TBA",
+      "releaseSource": "https://bethesda.net/en-US/news/a-note-from-bethesda-game-studios",
+      "storeUrl": "https://bethesda.net/en-US/news/a-note-from-bethesda-game-studios",
+      "watchCategory": "Future"
+    },
+    {
+      "id": "fallout-5",
+      "title": "Fallout 5",
+      "year": null,
+      "genres": [
+        "RPG",
+        "Open world"
+      ],
+      "kind": "candidate",
+      "release": "upcoming",
+      "releaseWindow": "TBA",
+      "releaseSource": "https://bethesda.net/en-US/news/a-note-from-bethesda-game-studios",
+      "storeUrl": "https://bethesda.net/en-US/news/a-note-from-bethesda-game-studios",
+      "watchCategory": "Future"
+    },
+    {
+      "id": "divinity",
+      "title": "Divinity",
+      "year": null,
+      "genres": [
+        "RPG",
+        "Party-based"
+      ],
+      "kind": "candidate",
+      "release": "upcoming",
+      "releaseWindow": "TBA",
+      "releaseSource": "https://larian.com/news/divinity-community-update-1_153",
+      "storeUrl": "https://larian.com/news/divinity-community-update-1_153",
+      "watchCategory": "Future",
+      "note": "Originally noted as DOS3 someday; Larian announced the new game as Divinity."
+    },
+    {
+      "id": "steam-1845910",
+      "title": "Dragon Age: The Veilguard",
+      "year": 2024,
+      "genres": [
+        "RPG",
+        "Action RPG"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "steamAppId": 1845910,
+      "storeUrl": "https://www.ea.com/games/dragon-age/dragon-age-the-veilguard/news/release-date-preorders",
+      "pitch": "Formerly known as Dragon Age: Dreadwolf; released October 31, 2024.",
+      "watchCategory": "Future",
+      "note": "Originally listed as Dragon Age: Dreadwolf; released as The Veilguard."
+    },
+    {
+      "id": "super-mario-world",
+      "title": "Super Mario World",
+      "year": 1990,
+      "genres": [
+        "Platformer"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "watchCategory": "Oldies"
+    },
+    {
+      "id": "zelda-link-past",
+      "title": "The Legend of Zelda: A Link to the Past",
+      "year": 1991,
+      "genres": [
+        "Adventure"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "watchCategory": "Oldies"
+    },
+    {
+      "id": "rock-roll-racing",
+      "title": "Rock n’ Roll Racing",
+      "year": 1993,
+      "genres": [
+        "Racing"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "watchCategory": "Oldies"
+    },
+    {
+      "id": "nba-jam",
+      "title": "NBA Jam",
+      "year": 1993,
+      "genres": [
+        "Sports"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "watchCategory": "Oldies"
+    },
+    {
+      "id": "chrono-trigger",
+      "title": "Chrono Trigger",
+      "year": 1995,
+      "genres": [
+        "RPG",
+        "Turn-based"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "watchCategory": "Oldies"
+    },
+    {
+      "id": "super-metroid",
+      "title": "Super Metroid",
+      "year": 1994,
+      "genres": [
+        "Action",
+        "Metroidvania"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "watchCategory": "Oldies"
+    },
+    {
+      "id": "donkey-kong-country",
+      "title": "Donkey Kong Country",
+      "year": 1994,
+      "genres": [
+        "Platformer"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "watchCategory": "Oldies"
+    },
+    {
+      "id": "secret-of-mana",
+      "title": "Secret of Mana",
+      "year": 1993,
+      "genres": [
+        "Action RPG"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "watchCategory": "Oldies"
+    },
+    {
+      "id": "steam-1145350",
+      "steamAppId": 1145350,
+      "title": "Hades II",
+      "year": 2025,
+      "genres": [
+        "Action",
+        "Roguelike"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "storeUrl": "https://store.steampowered.com/app/1145350/",
+      "pitch": "You already have Hades on your radar. Its sequel is a highly rated option for shorter sessions between epic RPGs.",
+      "edition": {
+        "name": "Standard edition",
+        "reason": "The base game includes the gameplay; the soundtrack is optional.",
+        "url": "https://store.steampowered.com/app/1145350/",
+        "asOf": "2026-12-30"
+      },
+      "score": {
+        "value": 94,
+        "platform": "PC",
+        "source": "https://store.steampowered.com/app/1145350/",
+        "asOf": "2026-12-30"
+      },
+      "deal": {
+        "edition": "Standard edition",
+        "price": 17.99,
+        "regular": 29.99,
+        "expires": "2027-01-04",
+        "url": "https://store.steampowered.com/app/1145350/",
+        "asOf": "2026-12-30",
+        "currency": "USD",
+        "store": "Steam"
+      }
+    },
+    {
+      "id": "steam-1627720",
+      "steamAppId": 1627720,
+      "title": "Lies of P",
+      "year": 2023,
+      "genres": [
+        "Action RPG",
+        "Soulslike"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "storeUrl": "https://store.steampowered.com/app/1627720/",
+      "pitch": "Your Dark Souls playtime makes this a natural candidate: challenging combat in a gothic story-driven world.",
+      "edition": {
+        "name": "Overture Bundle",
+        "reason": "Includes the core game and the major Overture expansion.",
+        "url": "https://store.steampowered.com/bundle/54629/",
+        "asOf": "2026-12-30"
+      },
+      "deal": {
+        "edition": "Overture Bundle",
+        "price": 59.98,
+        "regular": 89.98,
+        "expires": null,
+        "url": "https://store.steampowered.com/bundle/54629/",
+        "asOf": "2026-12-30",
+        "currency": "USD",
+        "store": "Steam"
+      },
+      "score": {
+        "value": 83,
+        "platform": "PC · launch score",
+        "source": "https://www.gamespress.com/pl/Acclaimed-Souls-like-Lies-of-P-Reaches-1-Million-Units-Sold-Less-Than-",
+        "asOf": "2026-12-30"
+      }
+    },
+    {
+      "id": "steam-1569580",
+      "steamAppId": 1569580,
+      "title": "Blue Prince",
+      "year": 2025,
+      "genres": [
+        "Puzzle",
+        "Adventure"
+      ],
+      "kind": "candidate",
+      "release": "released",
+      "storeUrl": "https://store.steampowered.com/app/1569580/",
+      "score": {
+        "value": 92,
+        "platform": "PC",
+        "source": "https://news.instant-gaming.com/en/articles/16985-hades-2-is-the-highest-rated-pc-game-of-2025-according-to-metacritic",
+        "asOf": "2026-12-30"
+      },
+      "pitch": "A deliberate genre stretch: acclaimed exploration and intricate puzzles, a good match for your time in Portal and Portal 2."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+const t=appTest;
+t.assert(t.html().includes('Game Three'),'discover renders');
+t.go('watchlist');t.assert(t.html().indexOf('Game One')<t.html().indexOf('Game Two'),'default watchlist order');
+t.click('down','one');t.assert(t.html().indexOf('Game Two')<t.html().indexOf('Game One'),'watchlist reorder');
+t.go('discover');t.click('watch','three');t.go('watchlist');t.assert(t.html().includes('Game Three'),'watch persists');
+t.go('releases');t.assert(t.html().includes('Game Two'),'watched releases');
+t.go('deals');t.assert(t.html().includes('No active watched deals'),'empty deals');
+t.go('library');t.assert(t.html().includes('Played Game')&&t.html().includes('55 h'),'played hours');
+t.click('favorite','four');t.assert(t.html().includes('★ Favorite'),'favorite toggles');
+t.assert(JSON.parse(localStorage.getItem('game-chase.state.v1')).favorites.includes('four'),'favorite persisted');
+if(typeof print==='function')print('App render and action smoke tests passed.');else console.log('App render and action smoke tests passed.');

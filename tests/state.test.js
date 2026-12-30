@@ -1,0 +1,22 @@
+const S=GameState;
+function assert(ok,label){if(!ok)throw Error(label);}
+let s=S.normalize();
+s=S.toggleWatch(s,'a');s=S.toggleWatch(s,'b');s=S.toggleWatch(s,'c');
+assert(s.rank.join()==='a,b,c','append watch order');
+s=S.move(s,'c',-1);assert(s.rank.join()==='a,c,b','reorder');
+s=S.move(s,'a',-1);assert(s.rank.join()==='a,c,b','boundary');
+s=S.toggleWatch(s,'c');assert(s.rank.join()==='a,b','remove rank');
+s=S.dismiss(s,'c');assert(s.dismissed.includes('c'),'dismiss');
+s=S.toggleWatch(s,'c');assert(!s.dismissed.includes('c'),'watch restores dismissed');
+s=S.toggleFavorite(s,'x');assert(s.favorites.includes('x'),'favorite');
+s=S.toggleFavorite(s,'x');assert(!s.favorites.includes('x'),'unfavorite');
+const games=S.steamImport({response:{games:[{appid:1,name:'Example',playtime_forever:90},{appid:2,name:'Unplayed',playtime_forever:0}]}});
+assert(games.length===1&&games[0].hours===1.5,'Steam conversion and filter');
+assert(S.merge([{id:'steam-1',genres:['RPG'],score:90}],games)[0].genres[0]==='RPG','import keeps curation');
+assert(S.merge([{id:'steam-1',genres:['RPG'],score:90}],games)[0].score===90,'import keeps score');
+let rejected=false;try{S.steamImport({response:{}})}catch{rejected=true;}assert(rejected,'reject private or invalid Steam response');
+assert(S.activeDeal({price:2,regular:5,asOf:'2026-12-30',expires:'2027-01-04'},'2027-01-04'),'last day');
+assert(!S.activeDeal({price:2,regular:5,asOf:'2026-12-30',expires:'2027-01-04'},'2027-01-05'),'expired deal');
+assert(!S.activeDeal({price:2,regular:5,asOf:'2026-12-30'},'2026-12-31'),'unknown expiration stale');
+assert(S.ranked([{id:'a'},{id:'b'},{id:'c'}],s).map(g=>g.id).join()==='a,b,c','ranked order persists');
+if(typeof print==='function')print('State tests passed.');else console.log('State tests passed.');

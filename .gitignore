@@ -1,0 +1,9 @@
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+.stagechase-kickoff.json
+steam-owned-games.json
+game-chase-backup.json

@@ -1,0 +1,13 @@
+# Monthly refresh checklist
+
+1. Ask for a current Game Chase backup if personal watchlist/favorites have changed; do not publish a backup containing private selections without approval.
+2. Optionally refresh Steam played games with `make steam-import`. Reconcile imported editions carefully, retaining IDs used by the browser; verify totals and unknowns.
+3. Research new and recent highly rated titles, emphasizing the last five years, RPGs, turn-based, open worlds, Soulslikes and occasional excellent games outside these genres. Don't assume a suggestion is watched. Write rationale in `pitch`.
+4. Verify announced release windows against publishers; never invent an exact date. Update `releaseWindow`, `releaseSource`, `year`, and `release` as appropriate.
+5. Verify Metacritic score by platform and edition; record `score.value`, `platform`, `source`, and `asOf`. Steam often shows the Metascore directly. If primary Metacritic is inaccessible, link a reliable secondary source or leave unknown.
+6. Check store listings for the base game and editions with substantive story expansions. Record `edition.name`, `reason`, `url` and `asOf`. Distinguish cosmetic/soundtrack bundles from meaningful content. Don't recommend repurchasing already owned content without verifying.
+7. Record USD prices for the correct edition (not base-game discounts misrepresented as bundle discounts). Set expiry only when the store supplies one and remove stale offers when the price is refreshed; undated discounts age out after the observation day.
+8. Update `updatedAt` only after curation, retain stable IDs, run `make build`, review the site and publish through the authorized GitHub Pages workflow.
+9. Report catalog changes and unresolved data. User selections stay local unless explicitly exported and imported.
+
+The initial source catalog includes manually supplied Steam hours and notes, Steam store price snapshots and publisher release announcements, as of December 30, 2026. Actual future releases and promotions can change.

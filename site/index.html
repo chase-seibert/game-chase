@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101315">
+<title>Game Chase — Find your next great game</title>
+<link rel="stylesheet" href="styles.css">
+<script src="data/catalog.js" defer></script>
+<script src="state.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<aside class="sidebar">
+  <a class="brand" href="#discover" aria-label="Game Chase home"><span class="brand-mark">G<span>›</span></span><span>GAME<span class="accent">CHASE</span></span></a>
+  <nav aria-label="Main navigation">
+    <a href="#discover" data-page="discover"><span class="nav-icon">✧</span> Discover</a>
+    <a href="#watchlist" data-page="watchlist"><span class="nav-icon">◎</span> Watchlist <span id="watch-count" class="nav-count">0</span></a>
+    <a href="#releases" data-page="releases"><span class="nav-icon">◷</span> Releases</a>
+    <a href="#deals" data-page="deals"><span class="nav-icon">◇</span> Deals</a>
+    <a href="#library" data-page="library"><span class="nav-icon">▤</span> Library</a>
+  </nav>
+  <div class="sidebar-bottom">
+    <div class="goal"><span class="eyebrow">THE PLAY PLAN</span><strong>1–2 games / year</strong><span>Make every game count.</span></div>
+    <button class="text-button" data-action="settings">⚙ &nbsp; Data &amp; settings</button>
+  </div>
+</aside>
+<main id="main">
+  <header class="topbar"><span class="section-label" id="breadcrumb">Discover</span><span class="refresh"><i></i> Catalog updated <span id="updated">—</span></span><button class="mobile-settings icon-button" data-action="settings" aria-label="Data and settings">⚙</button></header>
+  <div id="content" aria-live="polite"><div class="empty">Loading game catalog…</div></div>
+</main>
+</div>
+<dialog id="dialog" aria-labelledby="dialog-title"><div class="dialog-head"><h2 id="dialog-title"></h2><button class="icon-button" data-action="close" aria-label="Close dialog">×</button></div><div id="dialog-content"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="backup-file" accept="application/json,.json" hidden>
+<input type="file" id="steam-file" accept="application/json,.json" hidden>
+</body>
+</html>
