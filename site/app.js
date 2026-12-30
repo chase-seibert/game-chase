@@ -49,9 +49,35 @@
   const video=g=>link(g.videoUrl||'https://www.youtube.com/results?search_query='+encodeURIComponent(g.title+' gameplay trailer'),g.videoLabel|| (g.videoUrl?'YouTube trailer':'Find gameplay on YouTube'),'btn subtle');
   const artNote=g=>g.artworkNote?'<div class="art-note">'+esc(g.artworkNote)+'</div>':'';
   const details=g=>button('details',g.id,'Details','btn subtle');
+  function steamBadges(g){
+    const steam=g.steam;
+    if(steam?.status==='unavailable')return '<span class="steam-badge off-steam">Not on Steam</span>';
+    if((!steam&&!g.steamAppId)||steam?.status==='unconfirmed')return '<span class="steam-badge">Steam unconfirmed</span>';
+    const appId=steam?.appId||g.steamAppId;
+    const store='https://store.steampowered.com/app/'+appId+'/';
+    const strong=steam?.deck==='verified'&&steam.controller==='full'&&steam.cloud&&steam.achievements;
+    const label=steam?.status==='upcoming'?'Coming to Steam':strong?'Steam · Strong support':'On Steam';
+    const badges=[link(store,label,'steam-badge steam-store')];
+    if(steam?.deck){
+      const rating={verified:'Verified',playable:'Playable',unsupported:'Unsupported',unknown:'Unknown'}[steam.deck];
+      badges.push('<span class="steam-badge deck-'+steam.deck+'">Steam Deck '+rating+'</span>');
+      if(steam.cloud)badges.push('<span class="steam-badge">Steam Cloud</span>');
+      if(steam.achievements)badges.push('<span class="steam-badge">Achievements</span>');
+      if(steam.controller==='full')badges.push('<span class="steam-badge">Full controller</span>');
+      if(steam.controller==='partial')badges.push('<span class="steam-badge">Partial controller</span>');
+    }
+    return '<div class="steam-badges">'+badges.join('')+'</div>';
+  }
+  function steamDetails(g){
+    const notes=g.steam?.deckNotes||[];
+    return '<hr><h3>Steam support</h3>'+steamBadges(g)+
+      (notes.length?'<p>'+esc(notes.join(' '))+'</p>':'')+
+      (g.steam?.deck?'<p>Strong support means Valve rates the game Deck Verified and Steam lists cloud saves, achievements and full controller support.</p>'+
+        link('https://www.steamdeck.com/en/verified','Valve’s compatibility ratings ↗'):'');
+  }
   const discount=d=>Math.round(100*(1-d.price/d.regular));
   const dealLine=g=>g.deal&&S.activeDeal(g.deal,dateKey())?'<span class="tag">−'+discount(g.deal)+'%</span> <span class="deal-price">'+money(g.deal.price,g.deal.currency)+'</span>':'';
-  const card=(g,{showDismiss=false,mode='normal'}={})=>'<article class="game-card">'+art(g)+'<div class="card-body"><div class="card-head"><h3>'+esc(g.title)+'</h3>'+score(g)+'</div>'+meta(g)+artNote(g)+(mode==='deal'?'<div class="deal-price">'+money(g.deal.price,g.deal.currency)+' <del>'+money(g.deal.regular,g.deal.currency)+'</del> <span class="tag">−'+discount(g.deal)+'%</span></div><p>'+esc(g.deal.edition)+' · '+esc(g.deal.store)+' · '+(g.deal.expires?'Ends '+dateLabel(g.deal.expires):'No expiry reported')+'</p>':'<p>'+esc(g.pitch||g.playedSource||'')+'</p>')+(g.edition?'<div class="edition"><strong>Best edition</strong>'+esc(g.edition.name)+'</div>':'')+'<div class="actions">'+watch(g)+details(g)+video(g)+(mode==='deal'?link(g.deal.url,'Store ↗','btn subtle'):'')+'</div>'+(showDismiss?button('dismiss',g.id,'Not interested','text-button'):'')+'</div></article>';
+  const card=(g,{showDismiss=false,mode='normal'}={})=>'<article class="game-card">'+art(g)+'<div class="card-body"><div class="card-head"><h3>'+esc(g.title)+'</h3>'+score(g)+'</div>'+meta(g)+artNote(g)+(mode==='deal'?'':steamBadges(g))+(mode==='deal'?'<div class="deal-price">'+money(g.deal.price,g.deal.currency)+' <del>'+money(g.deal.regular,g.deal.currency)+'</del> <span class="tag">−'+discount(g.deal)+'%</span></div><p>'+esc(g.deal.edition)+' · '+esc(g.deal.store)+' · '+(g.deal.expires?'Ends '+dateLabel(g.deal.expires):'No expiry reported')+'</p>':'<p>'+esc(g.pitch||g.playedSource||'')+'</p>')+(g.edition?'<div class="edition"><strong>Best edition</strong>'+esc(g.edition.name)+'</div>':'')+'<div class="actions">'+watch(g)+details(g)+video(g)+(mode==='deal'?link(g.deal.url,'Store ↗','btn subtle'):'')+'</div>'+(showDismiss?button('dismiss',g.id,'Not interested','text-button'):'')+'</div></article>';
   const grid=(items,opts,emptyText)=>items.length?'<div class="grid">'+items.map(g=>card(g,opts)).join('')+'</div>':empty('Nothing here yet',emptyText||'Try changing your filters.');
   const empty=(title,body,action='')=>'<div class="empty"><h3>'+esc(title)+'</h3><p>'+esc(body)+'</p>'+action+'</div>';
   const heading=(title,sub,action='')=>'<div class="page-head"><div><h1>'+esc(title)+'</h1><p>'+esc(sub)+'</p></div>'+action+'</div>';
@@ -125,7 +151,7 @@
       '<h1>'+esc(profile.heading)+'</h1><div>'+profile.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join('')+'</div></section>':
       heading('Find your next great game.','');
     return intro+'<div id="featured-pick" '+(hasDiscoverFilter()?'hidden':'')+'>'+
-      (featured?'<article class="hero"><div class="hero-content"><span class="eyebrow">My top pick</span><h2>'+esc(featured.title)+'</h2><div class="meta">'+score(featured)+' · '+esc(featured.year)+' · '+esc(featured.genres.join(' / '))+'</div><p>'+esc(featured.pitch)+'</p><div class="actions">'+watch(featured)+details(featured)+button('dismiss',featured.id,'Not interested','text-button')+'</div></div>'+art(featured,true)+'</article>':'')+
+      (featured?'<article class="hero"><div class="hero-content"><span class="eyebrow">My top pick</span><h2>'+esc(featured.title)+'</h2><div class="meta">'+score(featured)+' · '+esc(featured.year)+' · '+esc(featured.genres.join(' / '))+'</div>'+steamBadges(featured)+'<p>'+esc(featured.pitch)+'</p><div class="actions">'+watch(featured)+details(featured)+button('dismiss',featured.id,'Not interested','text-button')+'</div></div>'+art(featured,true)+'</article>':'')+
       '</div>'+section('Games on my radar','',state.dismissed.length?button('restore',null,'Restore dismissed','btn subtle'):'')+filterBar('candidate')+'<div id="results">'+discoverResults()+'</div>';
   }
   function hasDiscoverFilter(){
@@ -146,6 +172,7 @@
       return '<article class="list-row watch-row"><span class="rank">'+(i+1)+'</span>'+art(g)+
         '<div><h3>'+esc(g.title)+'</h3>'+meta(g)+artNote(g)+
         (g.score?'<p>'+score(g)+' · '+esc(g.score.platform)+'</p>':'')+
+        steamBadges(g)+
         (g.pitch?'<p class="watch-pitch">'+esc(g.pitch)+'</p>':'')+
         (g.watchCategory?'<p class="category">'+esc(g.watchCategory)+'</p>':'')+
         (g.note?'<p>'+esc(g.note)+'</p>':'')+
@@ -274,6 +301,7 @@
   function openDialog(title,html){el('dialog-title').textContent=title;el('dialog-content').innerHTML=html;if(!dialog.open)dialog.showModal();}
   function showDetails(g){
     openDialog(g.title,art(g)+meta(g)+artNote(g)+(g.artworkSource?'<p>'+link(g.artworkSource,'Artwork source ↗')+'</p>':'')+(g.score?'<p>'+score(g)+' · '+esc(g.score.platform)+' · '+dateLabel(g.score.asOf)+'</p>':'')+(g.pitch?'<p>'+esc(g.pitch)+'</p>':'')+(g.note?'<p>'+esc(g.note)+'</p>':'')+
+      (g.steam||page==='releases'||page==='discover'?steamDetails(g):'')+
       (g.releaseSource?'<p>Release: '+esc(g.releaseWindow||'TBA')+' · '+link(g.releaseSource,'Publisher announcement ↗')+'</p>':'')+
       (g.edition?'<hr><h3>Recommended edition</h3><strong>'+esc(g.edition.name)+'</strong><p>'+esc(g.edition.reason)+'</p>'+link(g.edition.url,'Compare editions ↗'):'')+
       (g.deal?'<hr><h3>'+ (S.activeDeal(g.deal,dateKey())?'Recorded offer':'Past offer — verify current price')+'</h3><p>'+esc(g.deal.edition)+' · '+money(g.deal.price,g.deal.currency)+' (regular '+money(g.deal.regular,g.deal.currency)+') · '+dateLabel(g.deal.asOf)+(g.deal.expires?' · Ends '+dateLabel(g.deal.expires):' · No end date known')+'</p>'+link(g.deal.url,'Check price ↗'):'')+

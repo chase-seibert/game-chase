@@ -429,7 +429,14 @@
         "asOf": "2026-12-30",
         "expires": "2027-01-04"
       },
-      "artwork": "assets/covers/steam-1903340.jpg"
+      "artwork": "assets/covers/steam-1903340.jpg",
+      "steam": {
+        "status": "available",
+        "deck": "verified",
+        "controller": "full",
+        "cloud": true,
+        "achievements": true
+      }
     },
     {
       "id": "steam-1245620",
@@ -469,7 +476,14 @@
       "watchCategory": "To try",
       "artwork": "assets/covers/steam-1245620.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=MUV5dqaumHE",
-      "videoLabel": "Gameplay / trailer"
+      "videoLabel": "Gameplay / trailer",
+      "steam": {
+        "status": "available",
+        "deck": "verified",
+        "controller": "full",
+        "cloud": true,
+        "achievements": true
+      }
     },
     {
       "id": "steam-1771300",
@@ -499,7 +513,18 @@
       "watchCategory": "Research",
       "artwork": "assets/covers/steam-1771300.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=7ynJN-HejlY",
-      "videoLabel": "Gameplay / trailer"
+      "videoLabel": "Gameplay / trailer",
+      "steam": {
+        "status": "available",
+        "deck": "playable",
+        "controller": "full",
+        "cloud": true,
+        "achievements": true,
+        "deckNotes": [
+          "Some in-game text may be small on the Deck screen.",
+          "An external controller may need to be set as the primary controller."
+        ]
+      }
     },
     {
       "id": "steam-2679460",
@@ -536,7 +561,18 @@
         "asOf": "2026-12-30",
         "expires": "2027-01-04"
       },
-      "artwork": "assets/covers/steam-2679460.jpg"
+      "artwork": "assets/covers/steam-2679460.jpg",
+      "steam": {
+        "status": "available",
+        "deck": "playable",
+        "controller": "full",
+        "cloud": true,
+        "achievements": true,
+        "deckNotes": [
+          "Some in-game text may be small on the Deck screen.",
+          "First-time setup requires an internet connection."
+        ]
+      }
     },
     {
       "id": "steam-1091500",
@@ -556,7 +592,7 @@
         "source": "https://en.wikipedia.org/wiki/Cyberpunk_2077:_Phantom_Liberty",
         "asOf": "2026-12-30"
       },
-      "pitch": "I’d play this with Phantom Liberty. You liked the humor and settlement building in Fallout 4 and the freedom to improvise in Deus Ex. I think you’ll enjoy building a character who can get through a dangerous situation by hacking, sneaking or shooting.",
+      "pitch": "I’d play this with Phantom Liberty. You liked the humor in Fallout 4 and gave the original Deus Ex four stars. I think you’ll enjoy building a character who can get through a dangerous situation by hacking, sneaking or shooting.",
       "edition": {
         "name": "Ultimate Edition",
         "reason": "Includes the base game and Phantom Liberty story expansion.",
@@ -576,7 +612,14 @@
       "watchCategory": "Research",
       "artwork": "assets/covers/steam-1091500.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=UnA7tepsc7s",
-      "videoLabel": "Gameplay / trailer"
+      "videoLabel": "Gameplay / trailer",
+      "steam": {
+        "status": "available",
+        "deck": "verified",
+        "controller": "full",
+        "cloud": true,
+        "achievements": true
+      }
     },
     {
       "id": "steam-2677660",
@@ -613,7 +656,14 @@
         "asOf": "2026-12-30",
         "expires": "2027-01-04"
       },
-      "artwork": "assets/covers/steam-2677660.jpg"
+      "artwork": "assets/covers/steam-2677660.jpg",
+      "steam": {
+        "status": "available",
+        "deck": "verified",
+        "controller": "full",
+        "cloud": true,
+        "achievements": true
+      }
     },
     {
       "id": "witcher-4",
@@ -638,7 +688,11 @@
       "videoUrl": "https://www.youtube.com/watch?v=54dabgZJ5YA",
       "videoLabel": "Cinematic reveal trailer",
       "artwork": "assets/covers/witcher-4.jpg",
-      "artworkNote": "Official reveal trailer still"
+      "artworkNote": "Official reveal trailer still",
+      "steam": {
+        "status": "upcoming",
+        "appId": 5660540
+      }
     },
     {
       "id": "witcher-3-songs",
@@ -655,7 +709,11 @@
       "releaseSource": "https://www.cdprojekt.com/en/media/news/cd-projekt-red-wraps-up-the-first-half-of-2026/",
       "storeUrl": "https://www.thewitcher.com/",
       "artwork": "assets/covers/witcher-3-remastered.jpg",
-      "artworkNote": "Series artwork · The Witcher 3"
+      "artworkNote": "Series artwork · The Witcher 3",
+      "steam": {
+        "status": "upcoming",
+        "appId": 5006530
+      }
     },
     {
       "id": "steam-72850",
@@ -1095,7 +1153,14 @@
       "artwork": "assets/covers/steam-632470.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=I4lANeHB8cE",
       "videoLabel": "Gameplay / trailer",
-      "pitch": "I’d give this another look for the writing. You said Fallout 4 got you to listen to dialogue you might normally skip. Here your own skills interrupt conversations with advice, and I think you’ll enjoy deciding which voices to trust."
+      "pitch": "I’d give this another look for the writing. You said Fallout 4 got you to listen to dialogue you might normally skip. Here your own skills interrupt conversations with advice, and I think you’ll enjoy deciding which voices to trust.",
+      "steam": {
+        "status": "available",
+        "deck": "verified",
+        "controller": "full",
+        "cloud": true,
+        "achievements": true
+      }
     },
     {
       "id": "steam-914710",
@@ -1155,7 +1220,15 @@
         "source": "https://www.videogameschronicle.com/news/the-witcher-3-remastered-is-now-the-highest-scoring-game-of-2026-on-metacritic/",
         "asOf": "2026-12-30"
       },
-      "pitch": "I’d go back for the side quests. You remember the people in Baldur’s Gate II and the freedom to wander in Skyrim. I think you’ll enjoy following a seemingly routine monster hunt and finding out why the people involved disagree about what really happened."
+      "pitch": "I’d go back for the side quests. You remember the people in Baldur’s Gate II and the freedom to wander in Skyrim. I think you’ll enjoy following a seemingly routine monster hunt and finding out why the people involved disagree about what really happened.",
+      "steam": {
+        "status": "available",
+        "appId": 292030,
+        "deck": "verified",
+        "controller": "partial",
+        "cloud": true,
+        "achievements": true
+      }
     },
     {
       "id": "steam-220",
@@ -1491,7 +1564,11 @@
         "source": "https://www.dekudeals.com/items/the-legend-of-zelda-tears-of-the-kingdom",
         "asOf": "2026-12-30"
       },
-      "pitch": "I think you’ll have the most fun treating the world as a place to experiment. You loved roaming Hyrule in Breath of the Wild. This time you can build a vehicle out of whatever’s nearby or find your own way over an obstacle. I’d pick it for that freedom over the challenge."
+      "pitch": "I think you’ll have the most fun treating the world as a place to experiment. You loved roaming Hyrule in Breath of the Wild. This time you can build a vehicle out of whatever’s nearby or find your own way over an obstacle. I’d pick it for that freedom over the challenge.",
+      "steam": {
+        "status": "unavailable"
+      },
+      "storeUrl": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-switch/"
     },
     {
       "id": "steam-719040",
@@ -1531,7 +1608,17 @@
       "artwork": "assets/covers/steam-719040.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=YGSPq-K1khE",
       "videoLabel": "Gameplay / trailer",
-      "pitch": "I’d try this for the decisions you loved in Divinity. You get to build a squad, spend action points on positioning and attacks, and decide who gets the upper hand in a fight. I think the dark humor will land with you too."
+      "pitch": "I’d try this for the decisions you loved in Divinity. You get to build a squad, spend action points on positioning and attacks, and decide who gets the upper hand in a fight. I think the dark humor will land with you too.",
+      "steam": {
+        "status": "available",
+        "deck": "playable",
+        "controller": "unlisted",
+        "cloud": true,
+        "achievements": true,
+        "deckNotes": [
+          "You may need to open the on-screen keyboard manually."
+        ]
+      }
     },
     {
       "id": "steam-1145360",
@@ -1555,7 +1642,14 @@
       "artwork": "assets/covers/steam-1145360.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=Bz8l935Bv0Y",
       "videoLabel": "Gameplay / trailer",
-      "pitch": "I’d start with Hades before the sequel. You enjoy experimenting with builds and learning enemy patterns. The test for you is whether hearing what the characters have to say when you get back home makes you want to head out again."
+      "pitch": "I’d start with Hades before the sequel. You enjoy experimenting with builds and learning enemy patterns. The test for you is whether hearing what the characters have to say when you get back home makes you want to head out again.",
+      "steam": {
+        "status": "available",
+        "deck": "verified",
+        "controller": "full",
+        "cloud": true,
+        "achievements": true
+      }
     },
     {
       "id": "steam-367520",
@@ -1579,6 +1673,13 @@
         "platform": "PC",
         "source": "https://en.wikipedia.org/wiki/Hollow_Knight",
         "asOf": "2026-12-30"
+      },
+      "steam": {
+        "status": "available",
+        "deck": "verified",
+        "controller": "full",
+        "cloud": true,
+        "achievements": true
       }
     },
     {
@@ -1625,7 +1726,14 @@
       "artwork": "assets/covers/steam-2623190.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=kk5cymSWmqo",
       "videoLabel": "Gameplay / trailer",
-      "pitch": "I’d make an exception for this one because you singled out Oblivion as a game you’d actually replay. The remaster gives you a reason to revisit that world. I’d go in expecting the familiar quests and keep an eye on whether the late-game difficulty holds up."
+      "pitch": "I’d make an exception for this one because you singled out Oblivion as a game you’d actually replay. The remaster gives you a reason to revisit that world. I’d go in expecting the familiar quests and keep an eye on whether the late-game difficulty holds up.",
+      "steam": {
+        "status": "available",
+        "deck": "verified",
+        "controller": "partial",
+        "cloud": true,
+        "achievements": true
+      }
     },
     {
       "id": "bioshock-remake",
@@ -1644,7 +1752,11 @@
       "artwork": "assets/covers/bioshock-remake.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=pu-ofqVOFwU",
       "videoLabel": "Official BioShock trailer",
-      "pitch": "I’d watch this for the atmosphere and the chance to explore Rapture again. You gave BioShock Infinite 2.5 stars, so I’d wait to see how much freedom the remake gives you to use the environment and solve problems your own way."
+      "pitch": "I’d watch this for the atmosphere and the chance to explore Rapture again. You gave BioShock Infinite 2.5 stars, so I’d wait to see how much freedom the remake gives you to use the environment and solve problems your own way.",
+      "steam": {
+        "status": "upcoming",
+        "appId": 4029400
+      }
     },
     {
       "id": "elder-scrolls-6",
@@ -1663,7 +1775,10 @@
       "artwork": "assets/covers/elder-scrolls-6.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=OkFdqqyI8y4",
       "videoLabel": "Official announcement teaser",
-      "pitch": "I’d watch this for the freedom to get sidetracked. You’ve played every entry since Morrowind, and Skyrim still pulls you back. I’m hoping the next game gives you a reason to rethink that stealth archer build late in the story."
+      "pitch": "I’d watch this for the freedom to get sidetracked. You’ve played every entry since Morrowind, and Skyrim still pulls you back. I’m hoping the next game gives you a reason to rethink that stealth archer build late in the story.",
+      "steam": {
+        "status": "unconfirmed"
+      }
     },
     {
       "id": "fallout-5",
@@ -1681,7 +1796,10 @@
       "watchCategory": "Future",
       "artwork": "assets/covers/steam-377160.jpg",
       "artworkNote": "Series artwork · Fallout 4",
-      "pitch": "I’d watch for a single-player story with the humor and freedom you loved in Fallout 4. I’m especially interested in whether a new game could give you more reasons to keep developing your settlements."
+      "pitch": "I’d watch for a single-player story with the humor and freedom you loved in Fallout 4. I’m especially interested in whether a new game could give you more reasons to keep developing your settlements.",
+      "steam": {
+        "status": "unconfirmed"
+      }
     },
     {
       "id": "divinity",
@@ -1701,7 +1819,10 @@
       "videoLabel": "Reveal trailer",
       "artwork": "assets/covers/divinity.jpg",
       "artworkNote": "Official reveal trailer still",
-      "pitch": "I’d keep this at the top of your upcoming list. You said Original Sin 2 earned Larian your trust, and Baldur’s Gate 3 is your five-star game. I’m especially curious whether the next game can keep your builds feeling challenged all the way to the end."
+      "pitch": "I’d make this my first pick among the upcoming games. You said Original Sin 2 earned Larian your trust, and Baldur’s Gate 3 is your five-star game. I’m especially curious whether the next game can keep your builds feeling challenged all the way to the end.",
+      "steam": {
+        "status": "unconfirmed"
+      }
     },
     {
       "id": "steam-1845910",
@@ -1715,7 +1836,7 @@
       "release": "released",
       "steamAppId": 1845910,
       "storeUrl": "https://www.ea.com/games/dragon-age/dragon-age-the-veilguard/news/release-date-preorders",
-      "pitch": "I’d keep this on your list for the companions. You gave Dragon Age: Origins 3.5 stars and liked the characters in Mass Effect 2. My hesitation is the emphasis on real-time action when what you love most about party RPGs is planning everyone’s next move.",
+      "pitch": "I’d keep this on your list for the companions. You gave Mass Effect 2 four stars and Dragon Age: Origins three and a half. My hesitation is the emphasis on real-time action when what you love most about party RPGs is planning everyone’s next move.",
       "watchCategory": "To try",
       "note": "Originally listed as Dragon Age: Dreadwolf; released as The Veilguard.",
       "artwork": "assets/covers/steam-1845910.jpg",
@@ -1726,6 +1847,13 @@
         "platform": "PS5",
         "source": "https://www.radiotimes.com/technology/gaming/dragon-age-the-veilguard-review-round-up-what-do-the-critics-say/",
         "asOf": "2026-12-30"
+      },
+      "steam": {
+        "status": "available",
+        "deck": "verified",
+        "controller": "full",
+        "cloud": true,
+        "achievements": true
       }
     },
     {
@@ -1885,7 +2013,14 @@
         "currency": "USD",
         "store": "Steam"
       },
-      "artwork": "assets/covers/steam-1145350.jpg"
+      "artwork": "assets/covers/steam-1145350.jpg",
+      "steam": {
+        "status": "available",
+        "deck": "verified",
+        "controller": "full",
+        "cloud": true,
+        "achievements": true
+      }
     },
     {
       "id": "steam-1627720",
@@ -1922,7 +2057,18 @@
         "source": "https://www.gamespress.com/pl/Acclaimed-Souls-like-Lies-of-P-Reaches-1-Million-Units-Sold-Less-Than-",
         "asOf": "2026-12-30"
       },
-      "artwork": "assets/covers/steam-1627720.jpg"
+      "artwork": "assets/covers/steam-1627720.jpg",
+      "steam": {
+        "status": "available",
+        "deck": "playable",
+        "controller": "full",
+        "cloud": true,
+        "achievements": true,
+        "deckNotes": [
+          "Some in-game text may be small on the Deck screen.",
+          "An external controller may need to be set as the primary controller."
+        ]
+      }
     },
     {
       "id": "steam-1569580",
@@ -1943,7 +2089,14 @@
         "asOf": "2026-12-30"
       },
       "pitch": "I’d try this for the way it turns exploration into a puzzle. You gave Portal four stars, and here you get to decide what room goes behind each door. I’m curious whether the mystery will keep you coming back when the house resets each morning.",
-      "artwork": "assets/covers/steam-1569580.jpg"
+      "artwork": "assets/covers/steam-1569580.jpg",
+      "steam": {
+        "status": "available",
+        "deck": "verified",
+        "controller": "full",
+        "cloud": true,
+        "achievements": true
+      }
     },
     {
       "id": "everquest-2",
@@ -2105,7 +2258,14 @@
       "artwork": "assets/covers/steam-1043810.jpg",
       "artworkSource": "https://store.steampowered.com/app/1043810/",
       "videoUrl": "https://www.youtube.com/watch?v=ugGx4J-7zg",
-      "videoLabel": "YouTube trailer"
+      "videoLabel": "YouTube trailer",
+      "steam": {
+        "status": "available",
+        "deck": "verified",
+        "controller": "full",
+        "cloud": true,
+        "achievements": true
+      }
     },
     {
       "id": "steam-2186680",
@@ -2136,7 +2296,14 @@
       "artwork": "assets/covers/steam-2186680.jpg",
       "artworkSource": "https://store.steampowered.com/app/2186680/",
       "videoUrl": "https://www.youtube.com/watch?v=pM7NTyP8m7A",
-      "videoLabel": "YouTube trailer"
+      "videoLabel": "YouTube trailer",
+      "steam": {
+        "status": "available",
+        "deck": "verified",
+        "controller": "partial",
+        "cloud": true,
+        "achievements": true
+      }
     },
     {
       "id": "steam-480490",
@@ -2167,7 +2334,14 @@
       "artwork": "assets/covers/steam-480490.jpg",
       "artworkSource": "https://store.steampowered.com/app/480490/",
       "videoUrl": "https://www.youtube.com/watch?v=1hKTZGflqrc",
-      "videoLabel": "YouTube trailer"
+      "videoLabel": "YouTube trailer",
+      "steam": {
+        "status": "available",
+        "deck": "verified",
+        "controller": "full",
+        "cloud": true,
+        "achievements": true
+      }
     },
     {
       "id": "steam-1449110",
@@ -2197,7 +2371,14 @@
       "artwork": "assets/covers/steam-1449110.jpg",
       "artworkSource": "https://store.steampowered.com/app/1449110/",
       "videoUrl": "https://www.youtube.com/watch?v=EQ_PNu2c87A",
-      "videoLabel": "YouTube trailer"
+      "videoLabel": "YouTube trailer",
+      "steam": {
+        "status": "available",
+        "deck": "verified",
+        "controller": "full",
+        "cloud": true,
+        "achievements": true
+      }
     },
     {
       "id": "steam-835960",
@@ -2227,7 +2408,14 @@
       "artwork": "assets/covers/steam-835960.jpg",
       "artworkSource": "https://store.steampowered.com/app/835960/",
       "videoUrl": "https://www.youtube.com/watch?v=6slinvkF0Rs",
-      "videoLabel": "YouTube trailer"
+      "videoLabel": "YouTube trailer",
+      "steam": {
+        "status": "available",
+        "deck": "verified",
+        "controller": "full",
+        "cloud": true,
+        "achievements": true
+      }
     }
   ]
 }

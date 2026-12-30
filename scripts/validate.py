@@ -28,6 +28,18 @@ for game in data["games"]:
     assert game["kind"] in {"candidate", "played"}
     assert game["release"] in {"released", "upcoming"}
     if game.get("steamAppId"): assert id_ == f"steam-{game['steamAppId']}"
+    if "steam" in game:
+        steam = game["steam"]
+        status = steam["status"]
+        assert status in {"available", "upcoming", "unavailable", "unconfirmed"}
+        if status in {"available", "upcoming"}:
+            app = steam.get("appId", game.get("steamAppId"))
+            assert isinstance(app, int) and app > 0
+            assert (status == "upcoming") == (game["release"] == "upcoming")
+        if status == "available":
+            assert steam["deck"] in {"verified", "playable", "unsupported", "unknown"}
+            assert steam["controller"] in {"full", "partial", "unlisted"}
+            assert isinstance(steam["cloud"], bool) and isinstance(steam["achievements"], bool)
     if game["release"] == "upcoming": assert game.get("releaseWindow") and game.get("releaseSource")
     if game.get("hours") is not None: assert game["hours"] >= 0 and game["kind"] == "played"
     if "artwork" in game:

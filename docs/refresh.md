@@ -10,4 +10,6 @@
 8. Update `updatedAt` only after curation, retain stable IDs, run `make build`, review the site and publish through the authorized GitHub Pages workflow.
 9. Report catalog changes and unresolved data. User selections stay local unless explicitly exported and imported.
 
+For Discover and Releases, check the exact Steam listing and Valve’s Steam Deck rating. Use `steam.appId` for catalog entries with a separate ID. Record the store’s controller, Steam Cloud and achievements flags and any Deck caveats. Strong support requires all three features and Deck Verified. Use `unconfirmed` for titles without a confirmed listing and `unavailable` for games exclusive to another platform.
+
 The initial source catalog includes manually supplied Steam hours and notes, Steam store price snapshots and publisher release announcements, as of December 30, 2026. Actual future releases and promotions can change.

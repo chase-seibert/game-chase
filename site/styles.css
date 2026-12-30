@@ -80,6 +80,25 @@
 .hero-art.contain-art:after{z-index:2}
 .discover-intro{margin:0 0 30px}
 .hero h2{text-wrap:balance}
+.steam-badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.steam-badge{
+  display:inline-flex;
+  align-items:center;
+  padding:4px 8px;
+  border:1px solid #3a484c;
+  border-radius:6px;
+  color:#ced7da;
+  background:#202a2e;
+  font-size:12px;
+  font-weight:600;
+  line-height:1.35;
+}
+.steam-store{color:#b9e2fd;background:#203446;border-color:#375470}
+.steam-store:hover{text-decoration:underline}
+.deck-verified{color:#c8f6bd;background:#253b2a;border-color:#426244}
+.deck-playable{color:#ffe195;background:#3d3422;border-color:#6e5a2e}
+.off-steam,.deck-unsupported{color:#ffccbc;background:#3e2925;border-color:#73463c}
+.hero .steam-badges,.watch-row .steam-badges{margin-top:10px}
 .watch-row .watch-pitch{font-size:14px;line-height:1.55;color:#d0d8d4;margin:10px 0;max-width:68ch}
 .watch-row .row-controls{max-width:220px}
 @media(max-width:760px){
