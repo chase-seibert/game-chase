@@ -173,14 +173,14 @@
       const move=(direction,arrow,disabled)=>button(direction,g.id,arrow,'icon-button',
         'aria-label="Move '+esc(g.title)+' '+direction+'" '+(disabled?'disabled':''));
       return '<article class="list-row watch-row"><span class="rank">'+(i+1)+'</span>'+art(g)+
-        '<div><h3>'+esc(g.title)+'</h3>'+meta(g)+artNote(g)+
+        '<div class="watch-copy"><div class="watch-summary"><h3>'+esc(g.title)+'</h3>'+meta(g)+artNote(g)+
         (g.score?'<p>'+score(g)+' · '+esc(g.score.platform)+'</p>':'')+
-        steamBadges(g)+
+        '</div><div class="watch-body">'+steamBadges(g)+
         (g.pitch?'<p class="watch-pitch">'+esc(g.pitch)+'</p>':'')+
         (g.watchCategory?'<p class="category">'+esc(g.watchCategory)+'</p>':'')+
         (g.note?'<p>'+esc(g.note)+'</p>':'')+
         (g.edition?'<p>Best edition: '+esc(g.edition.name)+'</p>':'')+
-        (g.deal&&S.activeDeal(g.deal,dateKey())?'<p>'+dealLine(g)+'</p>':'')+'</div>'+
+        (g.deal&&S.activeDeal(g.deal,dateKey())?'<p>'+dealLine(g)+'</p>':'')+'</div></div>'+
         '<div class="row-controls">'+video(g)+move('up','↑',i===0)+move('down','↓',i===items.length-1)+
         details(g)+button('watch',g.id,'Remove','btn subtle','aria-label="Remove '+esc(g.title)+' from watchlist"')+'</div></article>';
     });

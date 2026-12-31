@@ -102,6 +102,9 @@
 .watch-row .watch-pitch{font-size:14px;line-height:1.55;color:#d0d8d4;margin:10px 0;max-width:68ch}
 .watch-row .row-controls{max-width:220px}
 @media(max-width:760px){
+  .watch-row .watch-copy{display:contents}
+  .watch-row .watch-body,.watch-row .row-controls{grid-column:1/-1}
+  .watch-row .steam-badges{margin-top:0}
   .watch-row .row-controls{max-width:none}
 }
 .discover-intro h1{
