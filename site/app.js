@@ -80,7 +80,14 @@
   }
   const discount=d=>Math.round(100*(1-d.price/d.regular));
   const dealLine=g=>g.deal&&S.activeDeal(g.deal,dateKey())?'<span class="tag">−'+discount(g.deal)+'%</span> <span class="deal-price">'+money(g.deal.price,g.deal.currency)+'</span>':'';
-  const card=(g,{showDismiss=false,mode='normal'}={})=>'<article class="game-card">'+art(g)+'<div class="card-body"><div class="card-head"><h3>'+esc(g.title)+'</h3>'+score(g)+'</div>'+meta(g)+artNote(g)+(mode==='deal'?'':steamBadges(g))+(mode==='deal'?'<div class="deal-price">'+money(g.deal.price,g.deal.currency)+' <del>'+money(g.deal.regular,g.deal.currency)+'</del> <span class="tag">−'+discount(g.deal)+'%</span></div><p>'+esc(g.deal.edition)+' · '+esc(g.deal.store)+' · '+(g.deal.expires?'Ends '+dateLabel(g.deal.expires):'No expiry reported')+'</p>':'<p>'+esc(g.pitch||g.playedSource||'')+'</p>')+(g.edition?'<div class="edition"><strong>Best edition</strong>'+esc(g.edition.name)+'</div>':'')+'<div class="actions">'+watch(g)+details(g)+video(g)+(mode==='deal'?link(g.deal.url,'Store ↗','btn subtle'):'')+'</div>'+(showDismiss?button('dismiss',g.id,'Not interested','text-button'):'')+'</div></article>';
+  const gameCard=(g,body,variant='')=>'<article class="game-card'+(variant?' '+variant:'')+'">'+art(g)+'<div class="card-body">'+body+'</div></article>';
+  const card=(g,{showDismiss=false,mode='normal'}={})=>gameCard(g,
+    '<div class="card-head"><h3>'+esc(g.title)+'</h3>'+score(g)+'</div>'+meta(g)+artNote(g)+
+    (mode==='deal'?'<div class="deal-price">'+money(g.deal.price,g.deal.currency)+' <del>'+money(g.deal.regular,g.deal.currency)+'</del> <span class="tag">−'+discount(g.deal)+'%</span></div><p>'+esc(g.deal.edition)+' · '+esc(g.deal.store)+' · '+(g.deal.expires?'Ends '+dateLabel(g.deal.expires):'No expiry reported')+'</p>'
+      :steamBadges(g)+'<p>'+esc(g.pitch||g.playedSource||'')+'</p>')+
+    (g.edition?'<div class="edition"><strong>Best edition</strong>'+esc(g.edition.name)+'</div>':'')+
+    '<div class="actions">'+watch(g)+details(g)+video(g)+(mode==='deal'?link(g.deal.url,'Store ↗','btn subtle'):'')+'</div>'+
+    (showDismiss?button('dismiss',g.id,'Not interested','text-button'):''));
   const grid=(items,opts,emptyText)=>items.length?'<div class="grid">'+items.map(g=>card(g,opts)).join('')+'</div>':empty('Nothing here yet',emptyText||'Try changing your filters.');
   const empty=(title,body,action='')=>'<div class="empty"><h3>'+esc(title)+'</h3><p>'+esc(body)+'</p>'+action+'</div>';
   const heading=(title,sub,action='')=>'<div class="page-head"><div><h1>'+esc(title)+'</h1><p>'+esc(sub)+'</p></div>'+action+'</div>';
@@ -169,23 +176,25 @@
   function watchlist(){
     const items=S.ranked(games,state).filter(g=>g.release==='released');
     const actions=editable?'<div class="actions"><a class="btn primary" href="#discover">+ Find games</a>'+button('add',null,'Add a game','btn')+'</div>':'';
-    const rows=items.map((g,i)=>{
+    const cards=items.map((g,i)=>{
       const move=(direction,arrow,disabled)=>button(direction,g.id,arrow,'icon-button',
         'aria-label="Move '+esc(g.title)+' '+direction+'" '+(disabled?'disabled':''));
-      return '<article class="list-row watch-row"><span class="rank">'+(i+1)+'</span>'+art(g)+
-        '<div class="watch-copy"><div class="watch-summary"><h3>'+esc(g.title)+'</h3>'+meta(g)+artNote(g)+
-        (g.score?'<p>'+score(g)+' · '+esc(g.score.platform)+'</p>':'')+
-        '</div><div class="watch-body">'+steamBadges(g)+
+      return gameCard(g,
+        '<div class="watch-summary"><span class="rank">'+(i+1)+'</span><div><h3>'+esc(g.title)+'</h3>'+meta(g)+artNote(g)+
+        (g.score?'<div class="meta">'+score(g)+' · '+esc(g.score.platform)+'</div>':'')+
+        '</div></div>'+steamBadges(g)+
         (g.pitch?'<p class="watch-pitch">'+esc(g.pitch)+'</p>':'')+
         (g.watchCategory?'<p class="category">'+esc(g.watchCategory)+'</p>':'')+
         (g.note?'<p>'+esc(g.note)+'</p>':'')+
         (g.edition?'<p>Best edition: '+esc(g.edition.name)+'</p>':'')+
-        (g.deal&&S.activeDeal(g.deal,dateKey())?'<p>'+dealLine(g)+'</p>':'')+'</div></div>'+
-        '<div class="row-controls">'+video(g)+move('up','↑',i===0)+move('down','↓',i===items.length-1)+
-        details(g)+button('watch',g.id,'Remove','btn subtle','aria-label="Remove '+esc(g.title)+' from watchlist"')+'</div></article>';
+        (g.deal&&S.activeDeal(g.deal,dateKey())?'<div class="watch-price">'+dealLine(g)+'</div>':'')+
+        '<div class="actions">'+video(g)+details(g)+'</div>'+
+        (editable?'<div class="actions watch-controls">'+move('up','↑',i===0)+move('down','↓',i===items.length-1)+
+        button('watch',g.id,'Remove','btn subtle','aria-label="Remove '+esc(g.title)+' from watchlist"')+'</div>':''),
+        'watch-card');
     });
     return heading('Your watchlist',editable?'Use the arrows to rank the games you want to play next.':'',actions)+
-      (rows.length?'<div class="list">'+rows.join('')+'</div>':empty(editable?'Build your shortlist':'No games on the watchlist',editable?'Add a game from Discover.':''))+
+      (cards.length?'<div class="grid watch-grid">'+cards.join('')+'</div>':empty(editable?'Build your shortlist':'No games on the watchlist',editable?'Add a game from Discover.':''))+
       upcomingReleases();
   }
   function upcomingReleases(){
@@ -216,7 +225,7 @@
       const aReviewed=Boolean(ratingFor(a)?.review?.trim()), bReviewed=Boolean(ratingFor(b)?.review?.trim());
       return br-ar || Number(bReviewed)-Number(aReviewed) || (ratingFor(a)?.title||a.title).localeCompare(ratingFor(b)?.title||b.title);
     });
-    return items.length?'<div class="list">'+items.map(g=>{
+    return items.length?'<div class="grid library-grid">'+items.map(g=>{
       const r=ratingFor(g)||{id:'game-'+g.id,gameId:g.id,title:g.title,category:'games',score:null};
       const hours=Number.isFinite(g.hours)?'<span class="hours">'+esc(g.playtimeLabel||g.hours.toLocaleString(undefined,{maximumFractionDigits:1})+' h')+' <small>Steam</small></span>':'';
       const review=r.review||'', shots=r.screenshots||[];
@@ -228,8 +237,9 @@
         '<span class="review-expand">'+expandLabel+'</span><span class="review-collapse">Show less</span></summary>'+
         (review?'<p class="review-text">'+esc(review)+'</p>':'')+
         '<div class="review-images">'+shots.map((path,i)=>'<a href="'+esc(path)+'" target="_blank" rel="noopener"><img src="'+esc(path)+'" alt="Screenshot '+(i+1)+' of '+esc(g.title)+'" loading="lazy"></a>').join('')+'</div></details>':'';
-      return '<article class="library-entry"><div class="list-row library-row">'+art(g)+'<div><h3>'+esc(r.title)+'</h3>'+stars(r)+preview+'</div>'+
-        '<div class="row-controls">'+hours+(editable?button('edit-review',r.id,review||shots.length?'Edit review':'Write review','btn subtle','data-game-id="'+esc(g.id)+'"'):'')+details(g)+'</div></div></article>';
+      return gameCard(g,'<h3>'+esc(r.title)+'</h3><div class="library-meta">'+stars(r)+hours+'</div>'+preview+
+        '<div class="actions">'+(editable?button('edit-review',r.id,review||shots.length?'Edit review':'Write review','btn subtle','data-game-id="'+esc(g.id)+'"'):'')+
+        details(g)+'</div>','library-card');
     }).join('')+'</div>':empty('No games yet',editable?'Add a game or import your Steam history.':'');
   }
   function stars(r){
